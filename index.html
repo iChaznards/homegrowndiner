@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Homegrown Diner</title>
+<meta name="claude:search" content="A bright, bold website for the farm and cooking game Homegrown Diner. Visitors see a big game screenshot with a Coming soon badge, a trailer spot, a screenshot gallery like a game store page and a short four-step roadmap drawn as crop plots. Barn red, sunny yellow, sky blue and grass green, with a gingham tablecloth trim.">
+<meta name="description" content="Homegrown Diner. Grow it. Cook it. Share it. Coming soon.">
+<meta property="og:title" content="Homegrown Diner">
+<meta property="og:description" content="Grow it. Cook it. Share it. Coming soon.">
+<meta property="og:image" content="https://homegrowndiner.com/images/hero.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="mark" href="#home">Homegrown Diner</a>
+  <nav class="scroll">
+    <a href="#trailer">Trailer</a>
+    <a href="#pictures">Pictures</a>
+    <a href="#roadmap">Roadmap</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <img class="hero-img" src="images/hero.jpg" alt="A red barn, a fluffy cow and a farmer in overalls on a sunny meadow">
+  <div class="hero-copy">
+    <h1 class="logo">Homegrown Diner</h1>
+    <p class="tag">Grow it. Cook it. Share it.</p>
+    <span class="soon">Coming soon</span>
+  </div>
+</section>
+
+<div class="gingham" aria-hidden="true"></div>
+
+<section class="band about">
+  <div class="wrap trio">
+    <div class="pillar"><img src="images/crops/tomato.png" alt="" width="96" height="96"><h2>Grow</h2><p>Tend the fields through every season.</p></div>
+    <div class="pillar"><img src="images/crops/pumpkin.png" alt="" width="96" height="96"><h2>Cook</h2><p>Turn the harvest into something good.</p></div>
+    <div class="pillar"><img src="images/crops/corn.png" alt="" width="96" height="96"><h2>Share</h2><p>Open the doors and fill the tables.</p></div>
+  </div>
+</section>
+
+<section class="band sky" id="trailer">
+  <div class="wrap">
+    <h2 class="head">Trailer</h2>
+    <div class="tabs" id="ttabs"></div>
+    <div class="screen" id="tscreen"></div>
+  </div>
+</section>
+
+<section class="band" id="pictures">
+  <div class="wrap">
+    <h2 class="head">Pictures</h2>
+    <figure class="viewer">
+      <div class="stage">
+        <img id="gmain" src="images/barn-and-friends.jpg" alt="">
+        <button class="nav prev" id="gprev" aria-label="Previous picture">&#8249;</button>
+        <button class="nav next" id="gnext" aria-label="Next picture">&#8250;</button>
+      </div>
+      <figcaption><span id="gcap"></span><span id="gcount"></span></figcaption>
+    </figure>
+    <div class="strip" id="gstrip" tabindex="0" aria-label="All pictures"></div>
+  </div>
+</section>
+
+<div class="gingham" aria-hidden="true"></div>
+
+<section class="band field" id="roadmap">
+  <div class="wrap">
+    <h2 class="head">Roadmap</h2>
+    <ol class="plots" id="plots"></ol>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="mark">Homegrown Diner</span>
+    <span>Pictures updated <span id="upd"></span>. Work in progress, so things will change.</span>
+    <a href="#home">Back to top</a>
+  </div>
+</footer>
+
+<script src="media.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
