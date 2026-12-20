@@ -1,6 +1,6 @@
 :root{
   color-scheme:light dark;
-  --red:#d6372b; --red-dk:#a3241b;
+  --red:#c4503f; --red-dk:#8f3a2d; --rust:#d9824a; --barnwood:#6e3b2a;
   --yellow:#ffd23f; --cream:#fff1bd; --brown:#4a2a18;
   --bg:light-dark(#ffffff,#15110d);
   --ink:light-dark(#2b1a10,#fbf1de);
@@ -26,7 +26,7 @@ h1,h2,.mark,.soon,.tabs button,.plots b{font-family:Fredoka,"Arial Rounded MT Bo
 
 /* top bar */
 .top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:16px;justify-content:space-between;
-  padding:10px max(5vw,16px);background:var(--red);color:#fff;box-shadow:0 3px 0 var(--red-dk)}
+  padding:10px max(5vw,16px);background:linear-gradient(90deg,var(--barnwood),var(--red) 45%,var(--rust));color:#fff;box-shadow:0 3px 0 var(--red-dk)}
 .mark{font-weight:700;font-size:22px;text-decoration:none;color:var(--cream);
   -webkit-text-stroke:5px var(--brown);paint-order:stroke fill;letter-spacing:.3px}
 .top nav{display:flex;gap:10px;padding:4px 2px 8px}
@@ -51,7 +51,7 @@ h1,h2,.mark,.soon,.tabs button,.plots b{font-family:Fredoka,"Arial Rounded MT Bo
 
 /* gingham tablecloth trim */
 .gingham{height:34px;background-color:#fff;
-  background-image:linear-gradient(90deg,rgba(214,55,43,.55) 50%,transparent 50%),linear-gradient(rgba(214,55,43,.55) 50%,transparent 50%);
+  background-image:linear-gradient(90deg,rgba(196,80,63,.5) 50%,transparent 50%),linear-gradient(rgba(196,80,63,.5) 50%,transparent 50%);
   background-size:34px 34px;border-block:3px solid var(--red-dk)}
 
 /* grow cook share */
@@ -116,7 +116,7 @@ figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 
   text-shadow:0 2px 0 rgba(0,0,0,.35),0 0 18px rgba(0,30,70,.5);padding:10px 0;min-height:44px}
 
 /* launcher download */
-.barn{background:var(--red);color:#fff}
+.barn{background:linear-gradient(160deg,var(--red),#a64836 55%,var(--barnwood));color:#fff}
 .barn .head{text-shadow:0 3px 0 rgba(0,0,0,.25)}
 .launch{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
 .lead{margin:0 0 22px;font-weight:700;font-size:clamp(18px,1.8vw,21px);max-width:44ch}
@@ -127,13 +127,13 @@ figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 
 .dl:focus-visible,.getit:focus-visible{outline:4px solid var(--yellow);outline-offset:4px}
 .fine{margin:18px 0 0;font-size:15px;font-weight:600;opacity:.92;max-width:52ch}
 .games{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:10px}
-.games li{background:var(--red-dk);border-radius:14px;padding:10px 16px}
+.games li{background:rgba(40,18,10,.28);border-left:6px solid var(--yellow);border-radius:14px;padding:10px 16px}
 .games b{display:block;font-family:Fredoka,system-ui,sans-serif;font-size:20px}
 .games span{font-weight:700;font-size:15px}
 .launch-shot{width:100%;height:auto;border-radius:18px;border:6px solid var(--brown);box-shadow:0 10px 0 rgba(40,20,8,.35)}
 
 /* footer */
-.foot{background:var(--red);color:#fff;padding:28px max(5vw,16px);border-top:6px solid var(--red-dk)}
+.foot{background:var(--brown);color:var(--cream);padding:28px max(5vw,16px);border-top:6px solid var(--red-dk)}
 .foot-in{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;font-weight:700}
 .foot a{font-weight:800}
 
