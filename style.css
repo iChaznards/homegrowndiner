@@ -153,3 +153,12 @@ figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 
 }
 @media (max-width:420px){.top .mark{display:none}.top{justify-content:center}.top nav a{padding:8px 8px;font-size:15px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* privacy page */
+.legal .wrap{max-width:780px}
+.legal h1{margin:0 0 4px}
+.legal h2{font-size:26px;margin:36px 0 10px;color:light-dark(var(--red-dk),var(--rust))}
+.legal .fine{margin:0 0 20px}
+.legal li{margin:0 0 12px}
+.legal a{color:inherit;font-weight:800}
+.legal code{font-size:15px;background:light-dark(#fbf1de,#2b2016);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
