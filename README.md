@@ -25,6 +25,8 @@ Then commit and push; GitHub Pages republishes in a minute or two.
 - `downloads/HaybaleGamesLauncher.exe` the Haybale Games launcher for Windows; `downloads/launcher.json` tells
   open launchers about it (version + sha256, update both together) (source and how to rebuild it:
   `pc/` in the hayride-launcher repo)
+- `downloads/HaybaleGamesSetup.exe` the installer people download from the page (wraps the same exe; rebuild it
+  with `pc/installer/` in hayride-launcher whenever the launcher exe changes)
 - `CNAME` tells GitHub Pages the site's address (homegrowndiner.com)
 
 ## Going live on GitHub Pages
