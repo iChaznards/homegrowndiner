@@ -29,9 +29,13 @@ h1,h2,.mark,.soon,.tabs button,.plots b{font-family:Fredoka,"Arial Rounded MT Bo
   padding:10px max(5vw,16px);background:var(--red);color:#fff;box-shadow:0 3px 0 var(--red-dk)}
 .mark{font-weight:700;font-size:22px;text-decoration:none;color:var(--cream);
   -webkit-text-stroke:5px var(--brown);paint-order:stroke fill;letter-spacing:.3px}
-.top nav{display:flex;gap:6px}
-.top nav a{font-weight:800;text-decoration:none;padding:10px 14px;border-radius:999px;min-height:44px;display:flex;align-items:center}
-.top nav a:hover,.top nav a:focus-visible{background:rgba(255,255,255,.18);outline:none}
+.top nav{display:flex;gap:10px;padding:4px 2px 8px}
+.top nav a{font:700 19px/1 Fredoka,"Arial Rounded MT Bold",system-ui,sans-serif;letter-spacing:.3px;text-decoration:none;
+  padding:8px 18px;border-radius:999px;min-height:44px;display:flex;align-items:center;
+  background:var(--cream);color:var(--brown);border:3px solid var(--brown);box-shadow:0 4px 0 var(--brown)}
+.top nav a:hover{background:var(--yellow);translate:0 -1px;box-shadow:0 5px 0 var(--brown)}
+.top nav a:active{translate:0 3px;box-shadow:0 1px 0 var(--brown)}
+.top nav a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 
 /* hero */
 .hero{position:relative;overflow:hidden;background:#8fc8ff;min-height:clamp(440px,78vh,860px);display:flex}
@@ -144,7 +148,8 @@ figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 
   .hero-img{object-position:34% 80%}
   .nav{width:44px;height:44px;font-size:28px}
   .mark{font-size:19px}
-  .top nav a{padding:10px 9px}
+  .top nav a{padding:8px 11px;font-size:16px}
+  .top nav{gap:6px}
 }
-@media (max-width:420px){.top .mark{display:none}.top{justify-content:center}.top nav a{padding:10px 6px}}
+@media (max-width:420px){.top .mark{display:none}.top{justify-content:center}.top nav a{padding:8px 8px;font-size:15px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
