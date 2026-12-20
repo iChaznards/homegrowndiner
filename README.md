@@ -21,7 +21,9 @@ Then commit and push; GitHub Pages republishes in a minute or two.
 - `style.css` colours, fonts, layout
 - `site.js` builds the trailer, gallery and roadmap from media.js
 - `media.js` the list you edit
-- `images/` screenshots; `images/crops/` crop icons from the game
+- `images/` screenshots; `images/crops/` crop icons from the game; `images/launcher.png` the launcher
+- `downloads/HaybaleGamesLauncher.exe` the Haybale Games launcher for Windows (source and how to rebuild it:
+  `pc/` in the hayride-launcher repo)
 - `CNAME` tells GitHub Pages the site's address (homegrowndiner.com)
 
 ## Going live on GitHub Pages
