@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "games": [
+    {
+      "id": "slop-to-farm",
+      "name": "Slop to Farm",
+      "tagline": "A chaotic farm-city where everyone is your neighbor.",
+      "accent": "#ff5fa2",
+      "phone": {
+        "url": "https://farm.homegrowndiner.com/",
+        "open": "frame",
+        "orientation": "any"
+      },
+      "pc": {
+        "type": "web",
+        "url": "https://farm.homegrowndiner.com/"
+      },
+      "art": {
+        "images": [
+          "https://homegrowndiner.com/images/slop-to-farm/town-square.jpg",
+          "https://homegrowndiner.com/images/slop-to-farm/open-farms.jpg",
+          "https://homegrowndiner.com/images/slop-to-farm/mega-mixer.jpg",
+          "https://homegrowndiner.com/images/slop-to-farm/gravy-gulch-run.jpg"
+        ],
+        "sprites": [
+          "https://homegrowndiner.com/images/launcher/slop-to-farm/playera.png",
+          "https://homegrowndiner.com/images/launcher/slop-to-farm/bandit.png",
+          "https://homegrowndiner.com/images/launcher/slop-to-farm/nana.png",
+          "https://homegrowndiner.com/images/launcher/slop-to-farm/cop.png",
+          "https://homegrowndiner.com/images/launcher/slop-to-farm/pip.png",
+          "https://homegrowndiner.com/images/launcher/slop-to-farm/clover.png",
+          "https://homegrowndiner.com/images/launcher/slop-to-farm/skin_chef.png",
+          "https://homegrowndiner.com/images/launcher/slop-to-farm/skin_cow.png"
+        ],
+        "particles": "confetti"
+      }
+    },
+    {
+      "id": "homegrown-diner",
+      "name": "Homegrown Diner",
+      "tagline": "Grow it, cook it, serve it.",
+      "accent": "#ffb627",
+      "phone": null,
+      "pc_only_note": "On PC for now",
+      "pc": {
+        "type": "patch",
+        "server": "https://apps.homegrowndiner.com/pc/",
+        "code": true,
+        "folder": "HomegrownDiner\\Game"
+      },
+      "art": {
+        "images": [
+          "https://homegrowndiner.com/images/hero.jpg",
+          "https://homegrowndiner.com/images/golden-hour.jpg",
+          "https://homegrowndiner.com/images/barn-and-friends.jpg",
+          "https://homegrowndiner.com/images/farmhouse-path.jpg",
+          "https://homegrowndiner.com/images/evening-drive.jpg",
+          "https://homegrowndiner.com/images/full-house.jpg",
+          "https://homegrowndiner.com/images/front-porch.jpg"
+        ],
+        "floaters": [
+          "https://homegrowndiner.com/images/crops/carrot.png",
+          "https://homegrowndiner.com/images/crops/corn.png",
+          "https://homegrowndiner.com/images/crops/tomato.png",
+          "https://homegrowndiner.com/images/crops/pumpkin.png",
+          "https://homegrowndiner.com/images/crops/strawberry.png",
+          "https://homegrowndiner.com/images/crops/cabbage.png",
+          "https://homegrowndiner.com/images/crops/eggplant.png",
+          "https://homegrowndiner.com/images/crops/wheat.png"
+        ],
+        "particles": "pollen"
+      }
+    },
+    {
+      "id": "homegrown-diner-test",
+      "name": "Homegrown Diner Remake",
+      "tagline": "Grow it, cook it, serve it, with friends.",
+      "accent": "#5cb944",
+      "phone": null,
+      "pc_only_note": "On PC for testers",
+      "pc": {
+        "type": "patch",
+        "server": "https://apps.homegrowndiner.com/pc/test/",
+        "code": true,
+        "folder": "HaybaleGames\\homegrown-diner-test"
+      },
+      "art": {
+        "images": [
+          "https://homegrowndiner.com/images/hayloft/diner.jpg",
+          "https://homegrowndiner.com/images/launcher/remake/02_golden_hour_harvest.jpg",
+          "https://homegrowndiner.com/images/hayloft/town-bus.jpg",
+          "https://homegrowndiner.com/images/launcher/remake/03_animals_by_the_barn.jpg",
+          "https://homegrowndiner.com/images/launcher/remake/05_full_house_at_the_diner.jpg",
+          "https://homegrowndiner.com/images/hayloft/diner-inside.jpg",
+          "https://homegrowndiner.com/images/launcher/remake/01_morning_on_the_farm.jpg",
+          "https://homegrowndiner.com/images/launcher/remake/07_winter_farm.jpg",
+          "https://homegrowndiner.com/images/launcher/remake/08_harvest_party.jpg"
+        ],
+        "sprites": [
+          "https://homegrowndiner.com/images/launcher/remake/farmer.png",
+          "https://homegrowndiner.com/images/launcher/remake/dog.png",
+          "https://homegrowndiner.com/images/launcher/remake/bea.png",
+          "https://homegrowndiner.com/images/launcher/remake/cal.png",
+          "https://homegrowndiner.com/images/launcher/remake/june.png",
+          "https://homegrowndiner.com/images/launcher/remake/mayor.png",
+          "https://homegrowndiner.com/images/launcher/remake/maya.png",
+          "https://homegrowndiner.com/images/launcher/remake/kid_kite.png",
+          "https://homegrowndiner.com/images/launcher/remake/sam.png",
+          "https://homegrowndiner.com/images/launcher/remake/officer.png"
+        ],
+        "particles": "pollen"
+      }
+    },
+    {
+      "id": "next-big-goof",
+      "name": "Next Game",
+      "tagline": "Something goofy is cooking.",
+      "accent": "#3ec1ff",
+      "coming_soon": true,
+      "art": {
+        "particles": "sparkle"
+      }
+    }
+  ],
+  "news": [
+    {
+      "id": "n4",
+      "title": "The Homegrown Diner Remake is in the launcher",
+      "body": "Testers: the newest build of the co-op remake is ready. Pick it on the left and press Update.",
+      "date": "2026-12-21",
+      "game": "homegrown-diner-test",
+      "tag": "Test Build"
+    },
+    {
+      "id": "n2",
+      "title": "Towns and police arrive in Slop to Farm",
+      "body": "Build a house, plant crops, and try not to get arrested.",
+      "date": "2026-12-15",
+      "game": "slop-to-farm",
+      "tag": "Patch notes"
+    },
+    {
+      "id": "n0",
+      "title": "Hayride is on your phone",
+      "body": "Add it to your Home Screen and your games open full screen.",
+      "date": "2026-12-18",
+      "tag": "Launcher"
+    },
+    {
+      "id": "n3",
+      "title": "Homegrown Diner: the menu is set",
+      "body": "The design questions are answered and the farm and diner loop is locked in.",
+      "date": "2026-12-12",
+      "game": "homegrown-diner",
+      "tag": "Dev diary"
+    }
+  ]
+}
