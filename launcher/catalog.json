@@ -17,10 +17,8 @@
       },
       "art": {
         "images": [
-          "https://homegrowndiner.com/images/slop-to-farm/town-square.jpg",
-          "https://homegrowndiner.com/images/slop-to-farm/open-farms.jpg",
-          "https://homegrowndiner.com/images/slop-to-farm/mega-mixer.jpg",
-          "https://homegrowndiner.com/images/slop-to-farm/gravy-gulch-run.jpg"
+          "https://homegrowndiner.com/images/launcher/slop-to-farm/town-square.jpg",
+          "https://homegrowndiner.com/images/launcher/slop-to-farm/open-farms.jpg"
         ],
         "sprites": [
           "https://homegrowndiner.com/images/launcher/slop-to-farm/playera.png",
@@ -86,12 +84,11 @@
       },
       "art": {
         "images": [
-          "https://homegrowndiner.com/images/hayloft/diner.jpg",
+          "https://homegrowndiner.com/images/launcher/remake/diner.jpg",
           "https://homegrowndiner.com/images/launcher/remake/02_golden_hour_harvest.jpg",
-          "https://homegrowndiner.com/images/hayloft/town-bus.jpg",
+          "https://homegrowndiner.com/images/launcher/remake/town-bus.jpg",
           "https://homegrowndiner.com/images/launcher/remake/03_animals_by_the_barn.jpg",
           "https://homegrowndiner.com/images/launcher/remake/05_full_house_at_the_diner.jpg",
-          "https://homegrowndiner.com/images/hayloft/diner-inside.jpg",
           "https://homegrowndiner.com/images/launcher/remake/01_morning_on_the_farm.jpg",
           "https://homegrowndiner.com/images/launcher/remake/07_winter_farm.jpg",
           "https://homegrowndiner.com/images/launcher/remake/08_harvest_party.jpg"
