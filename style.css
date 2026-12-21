@@ -209,3 +209,18 @@ figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 
   .gametabs a{flex:1 1 auto;justify-content:center;font-size:14px;padding:8px 6px;gap:5px;white-space:nowrap}
   .gametabs a::before{width:9px;height:9px}
 }
+@media (max-width:480px){
+  .gametabs a{font-size:13px;padding:8px 4px}
+  .gametabs a::before{display:none}
+}
+
+/* Hayloft (working name): same layout as Slop to Farm, green */
+.hayloft{background:linear-gradient(160deg,#e9f8d9,#d3f0c2 55%,#fff3c7);color:#1f3a12}
+.hayloft .slop-logo{-webkit-text-stroke-color:#2c6a1c;text-shadow:0 6px 0 rgba(44,106,28,.35)}
+.hayloft .slop-tag{color:#2f7d1f}
+.hayloft .play{background:#5cb944;border-color:#2c6a1c;box-shadow:0 6px 0 #2c6a1c}
+.hayloft .play:hover{background:#6ccb53;box-shadow:0 7px 0 #2c6a1c}
+.hayloft .play:active{box-shadow:0 2px 0 #2c6a1c}
+.hayloft .play:focus-visible{outline-color:#1f3a12}
+.hayloft .slop-hero,.hayloft .slop-shots img{border-color:#2c6a1c;box-shadow:0 8px 0 rgba(44,106,28,.3)}
+.slop-shots img{aspect-ratio:16/9;object-fit:cover}

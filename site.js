@@ -94,8 +94,8 @@
     const y = top.offsetHeight + bar.offsetHeight + 40;
     let cur = 0;
     starts.forEach((s, i) => { if (s && s.getBoundingClientRect().top <= y) cur = i; });
-    const nextTop = starts[2] && starts[2].getBoundingClientRect().bottom;
-    if (cur === 2 && nextTop < y) cur = -1; // past the next-game band: the launcher is for all games
+    const last = starts.length - 1, lastEnd = starts[last] && starts[last].getBoundingClientRect().bottom;
+    if (cur === last && lastEnd < y) cur = -1; // past the last game: the launcher is for all games
     links.forEach((a, i) => a.setAttribute("aria-current", i === cur));
   };
   mark(); addEventListener("scroll", mark, {passive: true});
