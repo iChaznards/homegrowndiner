@@ -78,3 +78,25 @@
 
   $("upd").textContent = S.updated || "";
 }
+
+// ---------- game tabs ----------
+{
+  const top = document.querySelector(".top"), bar = document.querySelector(".gametabs");
+  const fit = () => {
+    document.documentElement.style.setProperty("--toph", top.offsetHeight + "px");
+    document.documentElement.style.scrollPaddingTop = (top.offsetHeight + bar.offsetHeight + 8) + "px";
+  };
+  fit(); addEventListener("resize", fit);
+  // Each game owns the page from its own section down to the next game's section.
+  const links = [...bar.querySelectorAll("a")];
+  const starts = links.map(a => document.getElementById(a.dataset.sec));
+  const mark = () => {
+    const y = top.offsetHeight + bar.offsetHeight + 40;
+    let cur = 0;
+    starts.forEach((s, i) => { if (s && s.getBoundingClientRect().top <= y) cur = i; });
+    const last = starts.length - 1, lastEnd = starts[last] && starts[last].getBoundingClientRect().bottom;
+    if (cur === last && lastEnd < y) cur = -1; // past the last game: the launcher is for all games
+    links.forEach((a, i) => a.setAttribute("aria-current", i === cur));
+  };
+  mark(); addEventListener("scroll", mark, {passive: true});
+}

@@ -15,7 +15,7 @@
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
+html{scroll-behavior:smooth;scroll-padding-top:130px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
@@ -162,3 +162,65 @@ figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 
 .legal li{margin:0 0 12px}
 .legal a{color:inherit;font-weight:800}
 .legal code{font-size:15px;background:light-dark(#fbf1de,#2b2016);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+
+/* game tabs: one per game, jumps to its part of the page */
+.gametabs{position:sticky;top:var(--toph,70px);z-index:4;display:flex;gap:8px;padding:8px max(5vw,16px) 0;
+  background:var(--brown);border-bottom:4px solid var(--brown)}
+.gametabs a{flex:none;font:700 17px/1 Fredoka,"Arial Rounded MT Bold",system-ui,sans-serif;text-decoration:none;
+  display:flex;align-items:center;gap:8px;min-height:40px;padding:8px 16px;border-radius:12px 12px 0 0;
+  background:rgba(255,241,189,.14);color:var(--cream);border:3px solid transparent;border-bottom:0}
+.gametabs a::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 2px rgba(0,0,0,.25)}
+.gametabs a:hover{background:rgba(255,241,189,.26)}
+.gametabs a[aria-current=true]{background:var(--cream);color:var(--brown);border-color:var(--acc)}
+.gametabs a:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+
+/* Slop to Farm */
+.slop{background:linear-gradient(160deg,#ffe3f1,#f1dcff 55%,#d9f1ff);color:#3a1838}
+.slop-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.slop-logo{margin:0;font-weight:700;font-size:clamp(44px,6vw,76px);line-height:1;color:#fff;
+  -webkit-text-stroke:clamp(7px,1vw,12px) #7a1d5c;paint-order:stroke fill;text-shadow:0 6px 0 rgba(122,29,92,.35)}
+.slop-tag{margin:14px 0 8px;font-weight:800;font-size:clamp(19px,2.2vw,24px);color:#b3246f}
+.slop-lead{margin:0 0 22px;font-weight:600;max-width:46ch}
+.play{display:inline-flex;align-items:center;min-height:52px;padding:12px 28px;border-radius:16px;text-decoration:none;
+  font:700 clamp(20px,2.2vw,24px)/1 Fredoka,system-ui,sans-serif;background:#ff5fa2;color:#fff;
+  border:4px solid #7a1d5c;box-shadow:0 6px 0 #7a1d5c}
+.play:hover{background:#ff7ab3;translate:0 -1px;box-shadow:0 7px 0 #7a1d5c}
+.play:active{translate:0 4px;box-shadow:0 2px 0 #7a1d5c}
+.play:focus-visible{outline:3px solid #3a1838;outline-offset:4px}
+.slop-fine{margin:16px 0 0;font-size:15px;font-weight:700;opacity:.85}
+.slop-hero,.slop-shots img{width:100%;height:auto;border-radius:18px;border:5px solid #7a1d5c;box-shadow:0 8px 0 rgba(122,29,92,.3)}
+.slop-shots{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.slop-shots span{display:block;margin-top:10px;font:700 18px/1.2 Fredoka,system-ui,sans-serif;text-align:center}
+
+/* next game */
+.nextgame{background:linear-gradient(160deg,#3ec1ff,#2a7fd4);color:#fff;padding-block:clamp(32px,4vw,56px)}
+.next-in{display:flex;align-items:center;gap:clamp(18px,3vw,36px)}
+.next-in .head{margin:0 0 6px;text-shadow:0 3px 0 rgba(0,0,0,.2)}
+.next-in p{margin:0;font-weight:700}
+.next-tag{font-size:clamp(19px,2.2vw,24px)}
+.next-card{flex:none;width:clamp(84px,10vw,120px);aspect-ratio:1;border-radius:24px;display:grid;place-items:center;
+  font:700 clamp(52px,6vw,72px)/1 Fredoka,system-ui,sans-serif;color:#2a7fd4;background:#fff;
+  border:5px solid #12497f;box-shadow:0 8px 0 #12497f;transform:rotate(-4deg)}
+
+@media (max-width:760px){
+  .slop-top{grid-template-columns:1fr}
+  .slop-shots{grid-template-columns:1fr}
+  .gametabs{gap:5px;padding-inline:max(3vw,8px);overflow:hidden}
+  .gametabs a{flex:1 1 auto;justify-content:center;font-size:14px;padding:8px 6px;gap:5px;white-space:nowrap}
+  .gametabs a::before{width:9px;height:9px}
+}
+@media (max-width:480px){
+  .gametabs a{font-size:13px;padding:8px 4px}
+  .gametabs a::before{display:none}
+}
+
+/* Hayloft (working name): same layout as Slop to Farm, green */
+.hayloft{background:linear-gradient(160deg,#e9f8d9,#d3f0c2 55%,#fff3c7);color:#1f3a12}
+.hayloft .slop-logo{-webkit-text-stroke-color:#2c6a1c;text-shadow:0 6px 0 rgba(44,106,28,.35)}
+.hayloft .slop-tag{color:#2f7d1f}
+.hayloft .play{background:#5cb944;border-color:#2c6a1c;box-shadow:0 6px 0 #2c6a1c}
+.hayloft .play:hover{background:#6ccb53;box-shadow:0 7px 0 #2c6a1c}
+.hayloft .play:active{box-shadow:0 2px 0 #2c6a1c}
+.hayloft .play:focus-visible{outline-color:#1f3a12}
+.hayloft .slop-hero,.hayloft .slop-shots img{border-color:#2c6a1c;box-shadow:0 8px 0 rgba(44,106,28,.3)}
+.slop-shots img{aspect-ratio:16/9;object-fit:cover}
