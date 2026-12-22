@@ -100,3 +100,13 @@
   };
   mark(); addEventListener("scroll", mark, {passive: true});
 }
+
+// Hero loop: people who ask for less motion get the still picture.
+(function () {
+  var v = document.querySelector('video.hero-img');
+  if (!v || !window.matchMedia) return;
+  var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function apply() { if (mq.matches) { v.pause(); v.removeAttribute('autoplay'); } else if (v.paused) { v.play().catch(function () {}); } }
+  apply();
+  if (mq.addEventListener) mq.addEventListener('change', apply);
+})();
