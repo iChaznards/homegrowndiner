@@ -58,7 +58,7 @@ h1,h2,.mark,.soon,.tabs button,.plots b{font-family:Fredoka,"Arial Rounded MT Bo
 .about{background:var(--yellow);color:var(--brown)}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
 .pillar{text-align:center}
-.pillar img{margin:0 auto 6px;width:clamp(72px,9vw,108px);height:auto;filter:drop-shadow(0 5px 0 rgba(74,42,24,.25))}
+.pillar img{margin:0 auto 6px;width:clamp(96px,11vw,140px);height:auto;filter:drop-shadow(0 5px 0 rgba(74,42,24,.25))}
 .pillar h2{margin:0;font-size:clamp(30px,3.6vw,44px);line-height:1.05}
 .pillar p{margin:6px auto 0;max-width:24ch;font-weight:700}
 
@@ -140,19 +140,24 @@ figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 
 @media (max-width:760px){
   .trio{grid-template-columns:minmax(0,1fr)}
   .pillar{display:grid;grid-template-columns:80px minmax(0,1fr);text-align:left;align-items:center;gap:0 14px}
-  .pillar img{grid-row:span 2;margin:0}
+  .pillar img{grid-row:span 2;margin:0;width:80px}
   .pillar p{margin:0}
   .plots{grid-template-columns:repeat(2,minmax(0,1fr))}
   .launch{grid-template-columns:minmax(0,1fr)}
   .hero{min-height:clamp(460px,82vh,700px)}
-  .hero-img{object-position:34% 80%}
+  .hero-img{object-position:58% 80%}
   .nav{width:44px;height:44px;font-size:28px}
   .mark{font-size:19px}
   .top nav a{padding:8px 11px;font-size:16px}
   .top nav{gap:6px}
 }
 @media (max-width:420px){.top .mark{display:none}.top{justify-content:center}.top nav a{padding:8px 8px;font-size:15px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* gentle motion: pillar props bob, each a little out of step */
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-7px) rotate(-2deg)}}
+.pillar img{animation:bob 3.6s ease-in-out infinite;transform-origin:50% 90%}
+.pillar:nth-child(2) img{animation-delay:-1.2s}
+.pillar:nth-child(3) img{animation-delay:-2.4s}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pillar img{animation:none}}
 
 /* privacy page */
 .legal .wrap{max-width:780px}
