@@ -3,12 +3,16 @@
 // ============================================================
 //
 //  New screenshot?  Drop the picture in the images/ folder,
+//                   put a copy 384 px wide in images/thumbs/,
 //                   then add a line to "pictures" below.
 //                   The first picture shows first.
 //
 //  Trailer ready?   Upload it to YouTube, copy the code after
 //                   "v=" in its link (for example dQw4w9WgXcQ)
-//                   and paste it into "youtube" below.
+//                   and paste it into "youtube" below. The
+//                   Trailer part and its menu link show up
+//                   by themselves (add the link back to
+//                   privacy.html's menu too).
 //
 //  Roadmap moved?   Change "state" to "done", "now", "next"
 //                   or "later".
