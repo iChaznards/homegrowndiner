@@ -120,11 +120,28 @@
       }
     }
   ],
+  "patch_notes": [
+    {
+      "game": "homegrown-diner-test",
+      "title": "New update is out!",
+      "body": "Close the game, open the launcher and let it update Homegrown Diner Remake before you play. It fixes a bug that could overwrite your farm.",
+      "date": "2026-12-24",
+      "tag": "Patch",
+      "build": "2026-12-24_003703"
+    },
+    {
+      "game": "launcher",
+      "title": "Games update by themselves",
+      "body": "The launcher now keeps itself and your installed games up to date, and Play gets the newest version before it starts. You can turn this off in Options.\n\nPatch notes have their own tab, right here.",
+      "date": "2026-12-24",
+      "tag": "Update"
+    }
+  ],
   "news": [
     {
       "id": "n4",
       "title": "The Homegrown Diner Remake is in the launcher",
-      "body": "Testers: the newest build of the co-op remake is ready. Pick it on the left and press Update.",
+      "body": "Testers: the newest build of the co-op remake is ready. Pick it in the PC launcher and press Install or Update.",
       "date": "2026-12-21",
       "game": "homegrown-diner-test",
       "tag": "Test Build"
