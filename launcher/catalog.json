@@ -123,6 +123,14 @@
   "patch_notes": [
     {
       "game": "homegrown-diner-test",
+      "title": "Safer F9, and co-op and Diner fixes",
+      "body": "Pressing F9 now asks before it goes back to your last save. With friends, the truck stays with whoever is driving it, and the host's spending rule also covers cabins and Diner decor. Guests in the Diner are still there after you load, gold crops and great dishes keep their quality when you put them down, and the shop tells you why it stopped selling or buying.",
+      "date": "2026-12-24",
+      "tag": "Patch",
+      "build": "2026-12-24_015243"
+    },
+    {
+      "game": "homegrown-diner-test",
       "title": "New update is out!",
       "body": "Close the game, open the launcher and let it update Homegrown Diner Remake before you play. It fixes a bug that could overwrite your farm.",
       "date": "2026-12-24",
