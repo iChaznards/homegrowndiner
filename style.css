@@ -7,8 +7,8 @@
   --soft:light-dark(#6b4f3c,#cdbba3);
   --sky:light-dark(#8fd3ff,#142640);
   --sky2:light-dark(#d4efff,#1d3558);
-  --grass:light-dark(#5cb944,#1d3b18);
-  --grass2:light-dark(#3f9a2c,#16301a);
+  --grass:light-dark(#3f9a2c,#1d3b18);
+  --grass2:light-dark(#2c7f1d,#16301a);
   --soil:light-dark(#7a4a2a,#4a2d1a);
   --card:light-dark(#ffffff,#221a14);
 }
@@ -74,11 +74,6 @@ h1,h2,.mark,.soon,.tabs button,.plots b{font-family:Fredoka,"Arial Rounded MT Bo
 .tabs button[aria-pressed=true]{background:var(--red);color:#fff}
 .screen{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;border:6px solid var(--brown);background:#000;box-shadow:0 10px 0 rgba(40,20,8,.35)}
 .screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.screen .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.1) brightness(.8)}
-.screen .wait{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#fff;padding:16px}
-.wait .play{width:clamp(70px,10vw,110px);aspect-ratio:1;border-radius:50%;background:var(--red);border:5px solid #fff;display:grid;place-items:center;margin:0 auto 12px;box-shadow:0 6px 0 rgba(0,0,0,.3)}
-.wait .play::after{content:"";border-left:clamp(22px,3vw,34px) solid #fff;border-block:clamp(14px,2vw,21px) solid transparent;margin-left:8px}
-.wait p{margin:0;font:700 clamp(22px,3vw,34px) Fredoka,system-ui,sans-serif;text-shadow:0 3px 0 rgba(0,0,0,.4)}
 
 /* gallery */
 .viewer{margin:0}
@@ -86,7 +81,7 @@ h1,h2,.mark,.soon,.tabs button,.plots b{font-family:Fredoka,"Arial Rounded MT Bo
 .stage img{width:100%;height:100%;object-fit:cover}
 .nav{position:absolute;top:50%;translate:0 -50%;width:52px;height:52px;border-radius:50%;border:3px solid var(--brown);
   background:var(--yellow);color:var(--brown);font:700 34px/1 Fredoka,system-ui,sans-serif;cursor:pointer;display:grid;place-items:center;padding:0 0 4px}
-.prev{left:12px}.next{right:12px}
+.nav.prev{left:12px}.nav.next{right:12px}
 .nav:focus-visible,.strip button:focus-visible,.tabs button:focus-visible,.strip:focus-visible{outline:4px solid var(--red);outline-offset:3px}
 figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 0;font-weight:800;font-size:18px}
 #gcount{color:var(--soft);font-weight:700}
@@ -132,6 +127,11 @@ figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 
 .games span{font-weight:700;font-size:15px}
 .launch-shot{width:100%;height:auto;border-radius:18px;border:6px solid var(--brown);box-shadow:0 10px 0 rgba(40,20,8,.35)}
 
+/* phones and Macs: the launcher is Windows only, so offer the browser game instead */
+.notwin{margin:0;font-weight:800;font-size:clamp(18px,1.8vw,21px)}
+.notwin .dl{margin-top:12px}
+[hidden]{display:none!important}
+
 /* footer */
 .foot{background:var(--brown);color:var(--cream);padding:28px max(5vw,16px);border-top:6px solid var(--red-dk)}
 .foot-in{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;font-weight:700}
@@ -151,7 +151,7 @@ figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 
   .top nav a{padding:8px 11px;font-size:16px}
   .top nav{gap:6px}
 }
-@media (max-width:420px){.top .mark{display:none}.top{justify-content:center}.top nav a{padding:8px 8px;font-size:15px}}
+@media (max-width:420px){.top .mark{display:none}.top{justify-content:center;padding-inline:8px}.top nav{gap:5px}.top nav a{padding:8px 10px;font-size:15px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* privacy page */
@@ -182,9 +182,9 @@ figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 
 .slop-tag{margin:14px 0 8px;font-weight:800;font-size:clamp(19px,2.2vw,24px);color:#b3246f}
 .slop-lead{margin:0 0 22px;font-weight:600;max-width:46ch}
 .play{display:inline-flex;align-items:center;min-height:52px;padding:12px 28px;border-radius:16px;text-decoration:none;
-  font:700 clamp(20px,2.2vw,24px)/1 Fredoka,system-ui,sans-serif;background:#ff5fa2;color:#fff;
+  font:700 clamp(20px,2.2vw,24px)/1 Fredoka,system-ui,sans-serif;background:#c92f72;color:#fff;
   border:4px solid #7a1d5c;box-shadow:0 6px 0 #7a1d5c}
-.play:hover{background:#ff7ab3;translate:0 -1px;box-shadow:0 7px 0 #7a1d5c}
+.play:hover{background:#d63e84;translate:0 -1px;box-shadow:0 7px 0 #7a1d5c}
 .play:active{translate:0 4px;box-shadow:0 2px 0 #7a1d5c}
 .play:focus-visible{outline:3px solid #3a1838;outline-offset:4px}
 .slop-fine{margin:16px 0 0;font-size:15px;font-weight:700;opacity:.85}
@@ -193,7 +193,7 @@ figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 
 .slop-shots span{display:block;margin-top:10px;font:700 18px/1.2 Fredoka,system-ui,sans-serif;text-align:center}
 
 /* next game */
-.nextgame{background:linear-gradient(160deg,#3ec1ff,#2a7fd4);color:#fff;padding-block:clamp(32px,4vw,56px)}
+.nextgame{background:linear-gradient(160deg,#2079c0,#155fa8);color:#fff;padding-block:clamp(32px,4vw,56px)}
 .next-in{display:flex;align-items:center;gap:clamp(18px,3vw,36px)}
 .next-in .head{margin:0 0 6px;text-shadow:0 3px 0 rgba(0,0,0,.2)}
 .next-in p{margin:0;font-weight:700}
@@ -205,12 +205,13 @@ figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 
 @media (max-width:760px){
   .slop-top{grid-template-columns:1fr}
   .slop-shots{grid-template-columns:1fr}
-  .gametabs{gap:5px;padding-inline:max(3vw,8px);overflow:hidden}
-  .gametabs a{flex:1 1 auto;justify-content:center;font-size:14px;padding:8px 6px;gap:5px;white-space:nowrap}
+  .gametabs{gap:5px;padding-inline:max(3vw,8px);overflow-x:auto;scrollbar-width:none}
+  .gametabs::-webkit-scrollbar{display:none}
+  .gametabs a{flex:1 0 auto;justify-content:center;font-size:14px;padding:8px 8px;gap:5px;white-space:nowrap}
   .gametabs a::before{width:9px;height:9px}
 }
 @media (max-width:480px){
-  .gametabs a{font-size:13px;padding:8px 4px}
+  .gametabs a{font-size:13px;padding:8px 6px}
   .gametabs a::before{display:none}
 }
 
@@ -218,8 +219,8 @@ figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 
 .hayloft{background:linear-gradient(160deg,#e9f8d9,#d3f0c2 55%,#fff3c7);color:#1f3a12}
 .hayloft .slop-logo{-webkit-text-stroke-color:#2c6a1c;text-shadow:0 6px 0 rgba(44,106,28,.35)}
 .hayloft .slop-tag{color:#2f7d1f}
-.hayloft .play{background:#5cb944;border-color:#2c6a1c;box-shadow:0 6px 0 #2c6a1c}
-.hayloft .play:hover{background:#6ccb53;box-shadow:0 7px 0 #2c6a1c}
+.hayloft .play{background:#2f8424;border-color:#2c6a1c;box-shadow:0 6px 0 #2c6a1c}
+.hayloft .play:hover{background:#2c7f1d;box-shadow:0 7px 0 #2c6a1c}
 .hayloft .play:active{box-shadow:0 2px 0 #2c6a1c}
 .hayloft .play:focus-visible{outline-color:#1f3a12}
 .hayloft .slop-hero,.hayloft .slop-shots img{border-color:#2c6a1c;box-shadow:0 8px 0 rgba(44,106,28,.3)}

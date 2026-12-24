@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy · Homegrown Diner and the Haybale Games launcher</title>
-<meta name="description" content="What the Homegrown Diner website and the Haybale Games launcher collect: almost nothing.">
+<title>Privacy · Homegrown Diner, the Haybale Games launcher and Slop to Farm</title>
+<meta name="description" content="What the Homegrown Diner website, the Haybale Games launcher and Slop to Farm collect, and why.">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,39 +19,66 @@
     <a href="index.html#launcher">Launcher</a>
     <a href="index.html#pictures">Pictures</a>
     <a href="index.html#roadmap">Roadmap</a>
-    <a href="index.html#trailer">Trailer</a>
+    <!-- Trailer link comes back here when the trailer is posted (media.js) -->
   </nav>
 </header>
 
 <main class="band legal">
   <div class="wrap">
     <h1 class="head">Privacy</h1>
-    <p class="fine">Last updated 20 December 2026</p>
+    <p class="fine">Last updated 24 December 2026</p>
 
-    <p>This page covers the homegrowndiner.com website and the Haybale Games launcher for Windows, both made by
-      Haybale Games. The short version: we don't ask who you are, we don't use ads or trackers, and we don't sell
-      anything about you.</p>
+    <p>This page covers the homegrowndiner.com website, the Haybale Games launcher for Windows and our online game
+      Slop to Farm, all made by Haybale Games. The short version: we don't use ads or trackers, we don't sell
+      anything about you, and we only keep what the games need to work.</p>
 
     <h2>The launcher</h2>
     <ul>
       <li><b>What it sends.</b> To show the game list and keep things up to date, the launcher downloads files from
-        homegrowndiner.com and apps.homegrowndiner.com: the game list, the launcher's version file, and game files.
-        If you enter a tester access code, it's sent with game downloads so the server can check it. Nothing else
-        is sent: no name, email, account, hardware details, play time or crash reports.</li>
+        homegrowndiner.com and apps.homegrowndiner.com (the game list, the launcher's version file and Homegrown
+        Diner's files) and from slop.haybalegames.com (Slop to Farm's files). If you enter a tester access code,
+        it's sent with Homegrown Diner downloads so the server can check it. The launcher itself sends nothing
+        else: no name, email, account, hardware details, play time or crash reports.</li>
       <li><b>What it keeps on your PC.</b> Your settings, any access codes you typed, a copy of the game list and the
         games you install are stored in your own Windows user folder (<code>%LOCALAPPDATA%\HaybaleGames</code>, and
         <code>%LOCALAPPDATA%\HomegrownDiner</code> for older installs). They never leave your PC except as described
         above. Delete those folders to remove everything.</li>
-      <li><b>Web games.</b> Games marked "Plays in browser" open in your normal web browser, and the launcher sends
-        nothing to them.</li>
+      <li><b>Playing in the browser.</b> "Play in browser instead" just opens the game's web address in your normal
+        web browser. Once a game is running, what it sends is up to that game (see Slop to Farm below).</li>
+    </ul>
+
+    <h2>Slop to Farm</h2>
+    <p>Slop to Farm is played online, in the browser at farm.homegrowndiner.com, in its own app, or from the
+      launcher. It runs on our own game server, reached through Cloudflare.</p>
+    <ul>
+      <li><b>Your farmer.</b> You type a first and last name for your farmer. Other players see it, so it doesn't
+        need to be your real name. Your device makes a random secret code so it can find the same farmer next
+        time.</li>
+      <li><b>Accounts (optional).</b> You can play without one. If you make an account, we keep your username and
+        your password, stored salted and hashed (never as plain text), plus scrambled codes for up to 8 devices that
+        stay signed in.</li>
+      <li><b>Saved progress.</b> Your farmer, what you've earned and built, your friends, parties, gifts and
+        settings are saved on our game server so you can carry on later, and they are copied into our nightly
+        backups.</li>
+      <li><b>Chat.</b> Chat uses preset phrases only, with no typing. You can block other players.</li>
+      <li><b>Play counts.</b> The server counts how many farmers play each day, for how long, what they were doing
+        and where they stopped, so we can make the game better. These counts have no names, account details,
+        addresses or chat in them and are kept for 180 days. To avoid counting anyone twice, the server keeps a
+        one-way scrambled code for each of today's farmers, which is replaced every day. Nothing is sent to any
+        outside analytics service.</li>
+      <li><b>Report a problem.</b> If you send a report, we receive the topic, title and words you write, up to four
+        pictures (the first is a picture of the game screen as it was), your email address if you choose to give
+        one, the game's version, and what kind of device it is (operating system, processor and graphics card
+        names, window size and graphics setting). Reports go through our report service at apps.homegrowndiner.com
+        (on Cloudflare) and are emailed to us. We use your email address only to answer you.</li>
     </ul>
 
     <h2>The website</h2>
     <ul>
       <li>The site has no sign-up, forms, cookies, ads or analytics.</li>
-      <li>It's hosted on GitHub Pages, and the game servers run on Cloudflare. Like any web host, they see your IP
-        address and basic request details (such as your browser type) when you visit or download, and may keep them
-        briefly in their logs for security. See
+      <li>It's hosted on GitHub Pages, and the game servers are reached through Cloudflare. Like any web host, they
+        see your IP address and basic request details (such as your browser type) when you visit, play or download,
+        and may keep them briefly in their logs for security. See
         <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's
         privacy statement</a> and <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</li>
       <li>Fonts load from Google Fonts, so your browser asks Google's servers for them
@@ -60,12 +87,13 @@
     </ul>
 
     <h2>Children</h2>
-    <p>We don't knowingly collect personal information from anyone, including children under 13.</p>
+    <p>We don't ask for anyone's real name, age or address, including children under 13. Chat is preset phrases
+      only, and an email address is only ever sent if someone types it into a report.</p>
 
-    <h2>Changes and questions</h2>
-    <p>If this changes, for example when a game adds online play or accounts, we'll update this page and its date
-      first. Questions? Open an issue at
-      <a href="https://github.com/iChaznards/homegrowndiner/issues">github.com/iChaznards/homegrowndiner</a>.</p>
+    <h2>Changes, questions and deleting your data</h2>
+    <p>If what we collect changes, we'll update this page and its date first. For questions, or to have your Slop to
+      Farm farmer, account or reports deleted, email
+      <a href="mailto:support@haybalegames.com">support@haybalegames.com</a>.</p>
   </div>
 </main>
 

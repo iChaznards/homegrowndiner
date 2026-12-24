@@ -4,17 +4,19 @@
   const $ = id => document.getElementById(id);
 
   // ---------- trailer ----------
-  const trailers = (S.trailers || []).filter(t => t);
+  // The trailer part and its menu link stay hidden until media.js has a YouTube code.
+  const ytId = t => { const id = String((t && t.youtube) || "").trim(); return /^[\w-]{6,20}$/.test(id) ? id : ""; };
+  const trailers = (S.trailers || []).filter(ytId);
+  if (trailers.length) {
+    $("trailer").hidden = false;
+    document.querySelector('.top a[href="#trailer"]').hidden = false;
+  }
   const tscreen = $("tscreen"), ttabs = $("ttabs");
   const showTrailer = i => {
-    const t = trailers[i] || {};
-    const id = String(t.youtube || "").trim();
-    if (/^[\w-]{6,20}$/.test(id)) {
-      tscreen.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?rel=0" title="' + esc(t.title || "Trailer") +
-        '" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
-    } else {
-      tscreen.innerHTML = '<img class="poster" src="images/golden-hour.jpg" alt=""><div class="wait"><div><div class="play"></div><p>Trailer coming soon</p></div></div>';
-    }
+    const t = trailers[i];
+    if (!t) return;
+    tscreen.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + ytId(t) + '?rel=0" title="' + esc(t.title || "Trailer") +
+      '" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
     [...ttabs.children].forEach((b, j) => b.setAttribute("aria-pressed", j === i));
   };
   if (trailers.length > 1) {
@@ -28,7 +30,7 @@
   const gmain = $("gmain"), gcap = $("gcap"), gcount = $("gcount"), strip = $("gstrip");
   let cur = 0;
   strip.innerHTML = pics.map((p, i) =>
-    '<button type="button" data-i="' + i + '" aria-label="' + esc(p.caption || "Picture " + (i + 1)) + '"><img src="images/' + esc(p.file) + '" alt="" loading="lazy"></button>').join("");
+    '<button type="button" data-i="' + i + '" aria-label="' + esc(p.caption || "Picture " + (i + 1)) + '"><img src="images/thumbs/' + esc(p.file) + '" alt="" loading="lazy"></button>').join("");
   const show = (i, scroll) => {
     if (!pics.length) return;
     cur = (i + pics.length) % pics.length;
@@ -77,6 +79,15 @@
   }).join("");
 
   $("upd").textContent = S.updated || "";
+
+  // ---------- launcher: Windows only ----------
+  // Phones, Macs and Linux get the browser game instead of a setup file they can't open.
+  const ua = navigator.userAgent;
+  if (!/Windows/i.test(ua) || /Windows Phone|Mobile/i.test(ua)) {
+    document.querySelector(".launch-copy > .dl").hidden = true;
+    document.querySelector(".launch-copy > .fine").hidden = true;
+    document.querySelector(".notwin").hidden = false;
+  }
 }
 
 // ---------- game tabs ----------
