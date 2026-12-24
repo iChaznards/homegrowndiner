@@ -123,6 +123,14 @@
   "patch_notes": [
     {
       "game": "homegrown-diner-test",
+      "title": "Fairer prices, kinder guests and fixed side quests",
+      "body": "Everyone playing together needs this build.\n\nSelling: the first 10 of each crop or fish you sell in a day pay full price. After that each one pays a little less, but never under half. Prices reset every morning.\n\nGuests: serving late no longer costs Popularity. If you can't make a dish, say \"Sorry, we're out today\", or the guest leaves after an hour. Neither costs you anything.\n\nSide quests: Hank's fence, the vet's visit and the fire drill BBQ can now be finished.\n\nPrice war: win it by keeping your Popularity up and serving 10 guests. There's no deadline.\n\nFarm: each sprinkler waters once a day, a coop or barn pen holds 10 animals, and there's one birthday cake a year.\n\nCo-op: only one person can drive the truck, and the host can choose whether friends may send animals to the butcher.",
+      "date": "2026-12-24",
+      "tag": "Update",
+      "build": "2026-12-24_085557"
+    },
+    {
+      "game": "homegrown-diner-test",
       "title": "Your own bag, and a save slot menu",
       "body": "Playing with friends, everyone now has their own bag. Coins, the chest, keys and building kits are still shared, and your bag waits for you when you leave. Everyone needs this build to play together.\n\nOn the title screen, Continue and New Game slide out your three save slots, and a new farm never replaces an old one without asking first.",
       "date": "2026-12-24",
