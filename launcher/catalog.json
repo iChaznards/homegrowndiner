@@ -123,6 +123,14 @@
   "patch_notes": [
     {
       "game": "homegrown-diner-test",
+      "title": "Your own bag, and a save slot menu",
+      "body": "Playing with friends, everyone now has their own bag. Coins, the chest, keys and building kits are still shared, and your bag waits for you when you leave. Everyone needs this build to play together.\n\nOn the title screen, Continue and New Game slide out your three save slots, and a new farm never replaces an old one without asking first.",
+      "date": "2026-12-24",
+      "tag": "Update",
+      "build": "2026-12-24_041755"
+    },
+    {
+      "game": "homegrown-diner-test",
       "title": "Safer F9, and co-op and Diner fixes",
       "body": "Pressing F9 now asks before it goes back to your last save. With friends, the truck stays with whoever is driving it, and the host's spending rule also covers cabins and Diner decor. Guests in the Diner are still there after you load, gold crops and great dishes keep their quality when you put them down, and the shop tells you why it stopped selling or buying.",
       "date": "2026-12-24",
