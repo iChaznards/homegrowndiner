@@ -174,7 +174,7 @@ figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 
 .gametabs a[aria-current=true]{background:var(--cream);color:var(--brown);border-color:var(--acc)}
 .gametabs a:focus-visible{outline:3px solid #fff;outline-offset:-3px}
 
-/* Slop to Farm */
+/* Hayhem */
 .slop{background:linear-gradient(160deg,#ffe3f1,#f1dcff 55%,#d9f1ff);color:#3a1838}
 .slop-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
 .slop-logo{margin:0;font-weight:700;font-size:clamp(44px,6vw,76px);line-height:1;color:#fff;
@@ -215,7 +215,7 @@ figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 4px 
   .gametabs a::before{display:none}
 }
 
-/* Hayloft (working name): same layout as Slop to Farm, green */
+/* Hayloft (working name): same layout as Hayhem, green */
 .hayloft{background:linear-gradient(160deg,#e9f8d9,#d3f0c2 55%,#fff3c7);color:#1f3a12}
 .hayloft .slop-logo{-webkit-text-stroke-color:#2c6a1c;text-shadow:0 6px 0 rgba(44,106,28,.35)}
 .hayloft .slop-tag{color:#2f7d1f}
