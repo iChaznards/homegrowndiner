@@ -124,7 +124,7 @@
     {
       "game": "homegrown-diner-test",
       "title": "Help us fix freezes, if you want to",
-      "body": "The title screen now asks once if you want to share your computer's details and any freezes, slow play or sudden stops, to help us fix problems.\n\nIt shows you what would be sent first. Nothing is sent unless you say yes, and you can turn it off in Settings.",
+      "body": "If you already have a farm, the title screen now asks once whether you want to share your computer's details and any freezes, slow play or sudden stops, to help us fix problems.\n\nIt shows you what would be sent first. Nothing is sent unless you say yes, and you can turn it off in Settings.\n\nThe \"In the background\" setting is now on the Sound page.",
       "date": "2026-12-25",
       "tag": "Update",
       "build": "2026-12-25_003959"
