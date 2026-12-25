@@ -13,7 +13,7 @@
       },
       "pc": {
         "type": "web",
-        "url": "https://farm.homegrowndiner.com/",
+        "url": "https://hayhem.haybalegames.com/",
         "app": { "server": "https://slop.haybalegames.com/get/pc/", "folder": "HaybaleGames\\slop-to-farm" }
       },
       "art": {
