@@ -3,8 +3,8 @@
   "games": [
     {
       "id": "slop-to-farm",
-      "name": "Slop to Farm",
-      "tagline": "A chaotic farm-city where everyone is your neighbor.",
+      "name": "Hayhem",
+      "tagline": "Farm hard. Cause chaos. Take over the city.",
       "accent": "#ff5fa2",
       "phone": {
         "url": "https://farm.homegrowndiner.com/",
@@ -195,7 +195,7 @@
     },
     {
       "id": "n2",
-      "title": "Towns and police arrive in Slop to Farm",
+      "title": "Towns and police arrive in Hayhem",
       "body": "Build a house, plant crops, and try not to get arrested.",
       "date": "2026-12-15",
       "game": "slop-to-farm",
