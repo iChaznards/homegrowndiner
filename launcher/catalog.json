@@ -123,6 +123,14 @@
   "patch_notes": [
     {
       "game": "homegrown-diner-test",
+      "title": "Help us fix freezes, if you want to",
+      "body": "The title screen now asks once if you want to share your computer's details and any freezes, slow play or sudden stops, to help us fix problems.\n\nIt shows you what would be sent first. Nothing is sent unless you say yes, and you can turn it off in Settings.",
+      "date": "2026-12-25",
+      "tag": "Update",
+      "build": "2026-12-25_003959"
+    },
+    {
+      "game": "homegrown-diner-test",
       "title": "New ways to move, a minimap and a 12-month year",
       "body": "If you play together, update everyone at the same time.\n\nMoving around: there's a new walk, jog and sprint, a minimap you can close, and an arrow that points to your quest. The game also has its own mouse pointer.\n\nCalendar: the year now has 12 real months, so you can pick your real birthday.\n\nFarm: your first crops ripen in about 3 game hours. Hens lay an egg an hour while there is feed, and they can raise chicks. Your tools now work on trees, bushes, logs and rocks.\n\nTown: townsfolk no longer get stuck in their front doors, and talking to June is smoother.",
       "date": "2026-12-25",
