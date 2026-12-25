@@ -122,6 +122,13 @@
   ],
   "patch_notes": [
     {
+      "game": "launcher",
+      "title": "Download several games at once, or cancel one",
+      "body": "Games now install and update side by side, and each one shows its progress in the library. Press Cancel, or the x on a game, to stop its download. Next time it carries on from where it stopped.\n\nAutomatic updates also pause while you play.",
+      "date": "2026-12-25",
+      "tag": "Update"
+    },
+    {
       "game": "homegrown-diner-test",
       "title": "Fairer prices, kinder guests and fixed side quests",
       "body": "Everyone playing together needs this build.\n\nSelling: the first 10 of each crop or fish you sell in a day pay full price. After that each one pays a little less, but never under half. Prices reset every morning.\n\nGuests: serving late no longer costs Popularity. If you can't make a dish, say \"Sorry, we're out today\", or the guest leaves after an hour. Neither costs you anything.\n\nSide quests: Hank's fence, the vet's visit and the fire drill BBQ can now be finished.\n\nPrice war: win it by keeping your Popularity up and serving 10 guests. There's no deadline.\n\nFarm: each sprinkler waters once a day, a coop or barn pen holds 10 animals, and there's one birthday cake a year.\n\nCo-op: only one person can drive the truck, and the host can choose whether friends may send animals to the butcher.",
