@@ -1,4 +1,4 @@
-# Homegrown Diner website
+# Haybale Adventures website
 
 A plain static site (no build step). Open `index.html` in a browser to see it.
 
