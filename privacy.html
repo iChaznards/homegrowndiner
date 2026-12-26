@@ -3,8 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy · Homegrown Diner, the Haybale Games launcher and Hayhem</title>
-<meta name="description" content="What the Homegrown Diner website, the Haybale Games launcher and Hayhem collect, and why.">
+<script>
+  // The site's address is haybaleadventures.haybalegames.com. homegrowndiner.com stays up for the launcher and sends people on.
+  if (/^(www\.)?homegrowndiner\.com$/.test(location.hostname)) location.replace("https://haybaleadventures.haybalegames.com" + location.pathname + location.search + location.hash);
+</script>
+<link rel="canonical" href="https://haybaleadventures.haybalegames.com/privacy.html">
+<title>Privacy · Haybale Adventures, the Haybale Games launcher and Hayhem</title>
+<meta name="description" content="What the Haybale Adventures website, the Haybale Games launcher and Hayhem collect, and why.">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +19,7 @@
 <body>
 
 <header class="top">
-  <a class="mark" href="index.html#home">Homegrown Diner</a>
+  <a class="mark" href="index.html#home">Haybale Adventures</a>
   <nav class="scroll">
     <a href="index.html#launcher">Launcher</a>
     <a href="index.html#pictures">Pictures</a>
@@ -28,16 +33,16 @@
     <h1 class="head">Privacy</h1>
     <p class="fine">Last updated 24 December 2026</p>
 
-    <p>This page covers the homegrowndiner.com website, the Haybale Games launcher for Windows, our game
+    <p>This page covers the haybaleadventures.haybalegames.com website, the Haybale Games launcher for Windows, our game
       Homegrown Diner Remake and our online game Hayhem, all made by Haybale Games. The short version: we don't use ads or trackers, we don't sell
       anything about you, and we only keep what the games need to work.</p>
 
     <h2>The launcher</h2>
     <ul>
       <li><b>What it sends.</b> To show the game list and keep things up to date, the launcher downloads files from
-        homegrowndiner.com and apps.homegrowndiner.com (the game list, the launcher's version file and Homegrown
-        Diner's files) and from slop.haybalegames.com (Hayhem's files). If you enter a tester access code,
-        it's sent with Homegrown Diner downloads so the server can check it. The launcher itself sends nothing
+        homegrowndiner.com and apps.homegrowndiner.com (the game list, the launcher's version file and Haybale
+        Adventures' files) and from slop.haybalegames.com (Hayhem's files). If you enter a tester access code,
+        it's sent with Haybale Adventures downloads so the server can check it. The launcher itself sends nothing
         else: no name, email, account, hardware details, play time or crash reports.</li>
       <li><b>What it keeps on your PC.</b> Your settings, any access codes you typed, a copy of the game list and the
         games you install are stored in your own Windows user folder (<code>%LOCALAPPDATA%\HaybaleGames</code>, and
@@ -127,7 +132,7 @@
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <span class="mark">Homegrown Diner</span>
+    <span class="mark">Haybale Adventures</span>
     <a href="privacy.html">Privacy</a>
     <a href="index.html#home">Back to the site</a>
   </div>
