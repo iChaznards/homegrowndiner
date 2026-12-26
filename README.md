@@ -27,7 +27,10 @@ Then commit and push; GitHub Pages republishes in a minute or two.
   `pc/` in the hayride-launcher repo)
 - `downloads/HaybaleGamesSetup.exe` the installer people download from the page (wraps the same exe; rebuild it
   with `pc/installer/` in hayride-launcher whenever the launcher exe changes)
-- `CNAME` tells GitHub Pages the site's address (homegrowndiner.com)
+- `CNAME` tells GitHub Pages where it serves this folder (homegrowndiner.com). **Don't change it:** installed launchers
+  fetch their game list and updates from there. People see the site at `haybaleadventures.haybalegames.com`: a small
+  Cloudflare Worker (`site-address/` in hayride-launcher) shows this same folder there, and the script at the top of
+  each page sends visitors on from the old address
 
 ## Going live on GitHub Pages
 

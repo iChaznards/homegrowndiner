@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  // The site's address is haybaleadventures.haybalegames.com. homegrowndiner.com stays up for the launcher and sends people on.
+  if (/^(www\.)?homegrowndiner\.com$/.test(location.hostname)) location.replace("https://haybaleadventures.haybalegames.com" + location.pathname + location.search + location.hash);
+</script>
+<link rel="canonical" href="https://haybaleadventures.haybalegames.com/">
 <title>Haybale Adventures</title>
 <meta name="claude:search" content="A bright, bold website for the farm and cooking game Haybale Adventures. Visitors see a big game screenshot with a Coming soon badge, a trailer spot, a screenshot gallery like a game store page and a short four-step roadmap drawn as crop plots. Barn red, sunny yellow, sky blue and grass green, with a gingham tablecloth trim.">
 <meta name="description" content="Haybale Adventures. Grow it. Cook it. Share it. Coming soon.">
 <meta property="og:title" content="Haybale Adventures">
 <meta property="og:description" content="Grow it. Cook it. Share it. Coming soon.">
-<meta property="og:image" content="https://homegrowndiner.com/images/hero.jpg">
+<meta property="og:image" content="https://haybaleadventures.haybalegames.com/images/hero.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="favicon.png">
