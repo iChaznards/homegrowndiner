@@ -36,7 +36,7 @@
     },
     {
       "id": "homegrown-diner",
-      "name": "Homegrown Diner",
+      "name": "Haybale Adventures",
       "tagline": "Grow it, cook it, serve it.",
       "accent": "#ffb627",
       "phone": null,
@@ -210,7 +210,7 @@
     },
     {
       "id": "n3",
-      "title": "Homegrown Diner: the menu is set",
+      "title": "Haybale Adventures: the menu is set",
       "body": "The design questions are answered and the farm and diner loop is locked in.",
       "date": "2026-12-12",
       "game": "homegrown-diner",

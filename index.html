@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Homegrown Diner</title>
-<meta name="claude:search" content="A bright, bold website for the farm and cooking game Homegrown Diner. Visitors see a big game screenshot with a Coming soon badge, a trailer spot, a screenshot gallery like a game store page and a short four-step roadmap drawn as crop plots. Barn red, sunny yellow, sky blue and grass green, with a gingham tablecloth trim.">
-<meta name="description" content="Homegrown Diner. Grow it. Cook it. Share it. Coming soon.">
-<meta property="og:title" content="Homegrown Diner">
+<script>
+  // The site's address is haybaleadventures.haybalegames.com. homegrowndiner.com stays up for the launcher and sends people on.
+  if (/^(www\.)?homegrowndiner\.com$/.test(location.hostname)) location.replace("https://haybaleadventures.haybalegames.com" + location.pathname + location.search + location.hash);
+</script>
+<link rel="canonical" href="https://haybaleadventures.haybalegames.com/">
+<title>Haybale Adventures</title>
+<meta name="claude:search" content="A bright, bold website for the farm and cooking game Haybale Adventures. Visitors see a big game screenshot with a Coming soon badge, a trailer spot, a screenshot gallery like a game store page and a short four-step roadmap drawn as crop plots. Barn red, sunny yellow, sky blue and grass green, with a gingham tablecloth trim.">
+<meta name="description" content="Haybale Adventures. Grow it. Cook it. Share it. Coming soon.">
+<meta property="og:title" content="Haybale Adventures">
 <meta property="og:description" content="Grow it. Cook it. Share it. Coming soon.">
-<meta property="og:image" content="https://homegrowndiner.com/images/hero.jpg">
+<meta property="og:image" content="https://haybaleadventures.haybalegames.com/images/hero.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -20,7 +25,7 @@
 <body>
 
 <header class="top">
-  <a class="mark" href="#home">Homegrown Diner</a>
+  <a class="mark" href="#home">Haybale Adventures</a>
   <nav class="scroll">
     <a href="#launcher">Launcher</a>
     <a href="#pictures">Pictures</a>
@@ -29,7 +34,7 @@
   </nav>
 </header>
 <nav class="gametabs scroll" aria-label="Our games">
-  <a href="#home" style="--acc:#ffb627" data-sec="home">Homegrown Diner</a>
+  <a href="#home" style="--acc:#ffb627" data-sec="home">Haybale Adventures</a>
   <a href="#hayloft" style="--acc:#5cb944" data-sec="hayloft">Hayloft</a>
   <a href="#hayhem" style="--acc:#ff5fa2" data-sec="hayhem">Hayhem</a>
   <a href="#next-game" style="--acc:#3ec1ff" data-sec="next-game">Next Game</a>
@@ -38,7 +43,7 @@
 <section class="hero" id="home">
   <img class="hero-img" src="images/hero.jpg" alt="A red barn, a fluffy cow and a farmer in overalls on a sunny meadow">
   <div class="hero-copy">
-    <h1 class="logo">Homegrown Diner</h1>
+    <h1 class="logo">Haybale Adventures</h1>
     <p class="tag">Grow it. Cook it. Share it.</p>
     <span class="soon">Coming soon</span>
     <p><a class="getit" href="#launcher">Get the launcher</a></p>
@@ -158,7 +163,7 @@
       <p class="fine">Windows 10 or 11. Free, about 240 KB. Open the setup to install it for your account (no admin needed),
         with a Start menu shortcut and an uninstaller. Windows may say it protected your PC because the launcher is new: choose <b>More info</b>, then <b>Run anyway</b>.</p>
       <ul class="games">
-        <li><b>Homegrown Diner</b><span>Testers with an access code play it now. Everyone else, soon.</span></li>
+        <li><b>Haybale Adventures</b><span>Testers with an access code play it now. Everyone else, soon.</span></li>
         <li><b>Hayhem</b><span>Free. Install it and play in its own window, or play in your web browser instead.</span></li>
         <li><b>And more</b><span>New games show up in the launcher by themselves.</span></li>
       </ul>
@@ -170,7 +175,7 @@
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <span class="mark">Homegrown Diner</span>
+    <span class="mark">Haybale Adventures</span>
     <span>Pictures updated <span id="upd"></span>. Work in progress, so things will change.</span>
     <a href="privacy.html">Privacy</a>
     <a href="#home">Back to top</a>

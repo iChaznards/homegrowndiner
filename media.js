@@ -1,5 +1,5 @@
 // ============================================================
-//  HOMEGROWN DINER WEBSITE: the only file you need to edit
+//  HAYBALE ADVENTURES WEBSITE: the only file you need to edit
 // ============================================================
 //
 //  New screenshot?  Drop the picture in the images/ folder,
