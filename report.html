@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  // The site's address is haybaleadventures.haybalegames.com. homegrowndiner.com stays up for the launcher and sends people on.
+  if (/^(www\.)?homegrowndiner\.com$/.test(location.hostname)) location.replace("https://haybaleadventures.haybalegames.com" + location.pathname + location.search + location.hash);
+</script>
+<link rel="canonical" href="https://haybaleadventures.haybalegames.com/report.html">
+<title>Report a problem · Haybale Games</title>
+<meta name="description" content="Tell Haybale Games about a problem in one of our games.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="mark" href="index.html#home">Haybale Adventures</a>
+  <nav class="scroll">
+    <a href="index.html#launcher">Launcher</a>
+    <a href="index.html#pictures">Pictures</a>
+    <a href="index.html#roadmap">Roadmap</a>
+  </nav>
+</header>
+
+<main class="band legal report">
+  <div class="wrap">
+    <h1 class="head">Report a problem</h1>
+    <p class="ask"><b>Kids:</b> please ask a grown-up to fill this in with you.</p>
+
+    <noscript><p>This form needs JavaScript. You can email
+      <a href="mailto:support@haybalegames.com">support@haybalegames.com</a> instead.</p></noscript>
+
+    <form id="report" hidden>
+      <label for="game">Which game?</label>
+      <select id="game" name="game" required>
+        <option value="">Pick a game</option>
+        <option value="homegrown-diner-remake">Homegrown Diner Remake (Hayloft)</option>
+        <option value="homegrown-diner">Haybale Adventures</option>
+        <option value="slop-to-farm">Hayhem</option>
+      </select>
+
+      <label for="topic">What is it about?</label>
+      <select id="topic" name="topic">
+        <option value="bugs">Something is broken</option>
+        <option value="support">I need help, or something else</option>
+        <option value="accounts">An account</option>
+        <option value="refunds">A refund</option>
+        <option value="privacy">Privacy</option>
+      </select>
+
+      <label for="title">In a few words</label>
+      <input id="title" name="title" maxlength="120" required autocomplete="off" placeholder="The dog is stuck on the roof">
+
+      <label for="description">What happened?</label>
+      <textarea id="description" name="description" rows="7" maxlength="5000" required aria-describedby="description-tip"></textarea>
+      <p class="tip" id="description-tip">Where were you in the game, and what did you do just before? Please leave out names and other private things.</p>
+
+      <label for="version">Game version <span>(optional)</span></label>
+      <input id="version" name="version" maxlength="60" autocomplete="off" aria-describedby="version-tip">
+      <p class="tip" id="version-tip">Filled in for you when you come here from the launcher.</p>
+
+      <label for="info">What do you play on? <span>(optional)</span></label>
+      <input id="info" name="info" maxlength="400" autocomplete="off" placeholder="Windows 11 laptop, or a Steam Deck">
+
+      <label for="email">A grown-up's email <span>(optional)</span></label>
+      <input id="email" name="email" type="email" maxlength="200" autocomplete="email" aria-describedby="email-tip">
+      <p class="tip" id="email-tip">Only if you want an answer. We use it for nothing else.</p>
+
+      <label class="check"><input type="checkbox" id="grownup" required><span>I'm a grown-up, or a grown-up is helping me.</span></label>
+
+      <button class="dl" id="send">Send</button>
+      <p class="said" id="said" role="status"></p>
+      <p class="tip">We get only what is in the boxes above. See our <a href="privacy.html">privacy page</a>.</p>
+    </form>
+
+    <div id="thanks" tabindex="-1" hidden>
+      <h2>Thank you!</h2>
+      <p>Your report is on its way to us. If you gave an email address, that's where we'll answer.</p>
+      <p><a href="report.html">Report something else</a></p>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="mark">Haybale Adventures</span>
+    <a href="report.html">Report a problem</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="index.html#home">Back to the site</a>
+  </div>
+</footer>
+<script src="report.js"></script>
+</body>
+</html>

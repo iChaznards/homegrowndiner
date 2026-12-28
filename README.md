@@ -21,6 +21,8 @@ Then commit and push; GitHub Pages republishes in a minute or two.
 - `style.css` colours, fonts, layout
 - `site.js` builds the trailer, gallery and roadmap from media.js
 - `media.js` the list you edit
+- `report.html`, `report.js` the "Report a problem" form; it posts to the report box (`Tools/bug_reports` in the
+  FarmRestaurant repo). The launcher opens it as `report.html?game=<id>&v=<version>`
 - `images/` screenshots; `images/crops/` crop icons from the game; `images/launcher.png` the launcher
 - `downloads/HaybaleGamesLauncher.exe` the Haybale Games launcher for Windows; `downloads/launcher.json` tells
   open launchers about it (version + sha256, update both together) (source and how to rebuild it:
