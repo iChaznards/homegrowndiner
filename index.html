@@ -9,181 +9,115 @@
 </script>
 <link rel="canonical" href="https://haybaleadventures.haybalegames.com/">
 <title>Haybale Adventures</title>
-<meta name="claude:search" content="A bright, bold website for the farm and cooking game Haybale Adventures. Visitors see a big game screenshot with a Coming soon badge, a trailer spot, a screenshot gallery like a game store page and a short four-step roadmap drawn as crop plots. Barn red, sunny yellow, sky blue and grass green, with a gingham tablecloth trim.">
-<meta name="description" content="Haybale Adventures. Grow it. Cook it. Share it. Coming soon.">
+<meta name="claude:search" content="The website for the farm and cooking game Haybale Adventures. A wide picture from the game shows four people at a supper table in front of a red barn restaurant. Below it: grow, cook and share, the people you meet, a roadmap drawn as crop plots and the Windows launcher download. Barn red, sunny yellow and sky blue.">
+<meta name="description" content="Grow it. Cook it. Share it. A farm and restaurant game for one to eight players. Coming soon.">
 <meta property="og:title" content="Haybale Adventures">
 <meta property="og:description" content="Grow it. Cook it. Share it. Coming soon.">
-<meta property="og:image" content="https://haybaleadventures.haybalegames.com/images/hero.jpg">
+<meta property="og:image" content="https://haybaleadventures.haybalegames.com/images/home/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Haybale Adventures: four people and a dog at a supper table in front of a red barn restaurant">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
 
-<header class="top">
-  <a class="mark" href="#home">Haybale Adventures</a>
-  <nav class="scroll">
-    <a href="#launcher">Launcher</a>
-    <a href="#pictures">Pictures</a>
+<header class="hero" id="home">
+  <picture>
+    <source media="(max-width:760px)" srcset="images/home/supper-tall.jpg" width="1080" height="1920">
+    <img src="images/home/supper-wide.jpg" width="2560" height="1440" alt="Four people and a dog at a supper table under string lights, in front of the red barn Restaurant">
+  </picture>
+  <nav>
+    <a href="#folks">Folks</a>
     <a href="#roadmap">Roadmap</a>
     <a href="#trailer" hidden>Trailer</a>
+    <a href="#launcher">Launcher</a>
   </nav>
-</header>
-<nav class="gametabs scroll" aria-label="Our games">
-  <a href="#home" style="--acc:#ffb627" data-sec="home">Haybale Adventures</a>
-  <a href="#hayloft" style="--acc:#5cb944" data-sec="hayloft">Hayloft</a>
-  <a href="#hayhem" style="--acc:#ff5fa2" data-sec="hayhem">Hayhem</a>
-  <a href="#next-game" style="--acc:#3ec1ff" data-sec="next-game">Next Game</a>
-</nav>
-
-<section class="hero" id="home">
-  <img class="hero-img" src="images/hero.jpg" alt="A red barn, a fluffy cow and a farmer in overalls on a sunny meadow">
-  <div class="hero-copy">
-    <h1 class="logo">Haybale Adventures</h1>
+  <h1>Haybale Adventures</h1>
+  <div class="call">
     <p class="tag">Grow it. Cook it. Share it.</p>
-    <span class="soon">Coming soon</span>
-    <p><a class="getit" href="#launcher">Get the launcher</a></p>
+    <a class="btn" href="#launcher">Get the launcher</a>
+    <p class="soon">Coming soon. Testers are playing now.</p>
   </div>
+</header>
+
+<main>
+<section class="days">
+  <figure><img src="images/home/grow.jpg" width="1100" height="825" loading="lazy" alt="Rows of carrots and cabbages on the farm"><figcaption><h2>Grow</h2><p>Plant, water and harvest through four seasons.</p></figcaption></figure>
+  <figure><img src="images/home/cook.jpg" width="860" height="645" loading="lazy" alt="Plates of supper and a basket of vegetables on a wooden table"><figcaption><h2>Cook</h2><p>Turn the harvest into meals in your own kitchen.</p></figcaption></figure>
+  <figure><img src="images/home/share.jpg" width="1100" height="825" loading="lazy" alt="Bea bringing a plate of food to the table"><figcaption><h2>Share</h2><p>Open your restaurant and feed the whole town.</p></figcaption></figure>
 </section>
 
-<div class="gingham" aria-hidden="true"></div>
-
-<section class="band about">
-  <div class="wrap trio">
-    <div class="pillar"><img src="images/crops/tomato.png" alt="" width="96" height="96"><h2>Grow</h2><p>Tend the fields through every season.</p></div>
-    <div class="pillar"><img src="images/crops/pumpkin.png" alt="" width="96" height="96"><h2>Cook</h2><p>Turn the harvest into something good.</p></div>
-    <div class="pillar"><img src="images/crops/corn.png" alt="" width="96" height="96"><h2>Share</h2><p>Open the doors and fill the tables.</p></div>
-  </div>
+<section class="trailer band" id="trailer" hidden>
+  <div class="wrap"><h2>Trailer</h2><div class="screen"></div></div>
 </section>
 
-<section class="band sky" id="trailer" hidden>
+<section class="folks band" id="folks">
   <div class="wrap">
-    <h2 class="head">Trailer</h2>
-    <div class="tabs" id="ttabs"></div>
-    <div class="screen" id="tscreen"></div>
-  </div>
-</section>
-
-<section class="band" id="pictures">
-  <div class="wrap">
-    <h2 class="head">Pictures</h2>
-    <figure class="viewer">
-      <div class="stage">
-        <img id="gmain" src="images/barn-and-friends.jpg" alt="">
-        <button class="nav prev" id="gprev" aria-label="Previous picture">&#8249;</button>
-        <button class="nav next" id="gnext" aria-label="Next picture">&#8250;</button>
-      </div>
-      <figcaption><span id="gcap"></span><span id="gcount"></span></figcaption>
-    </figure>
-    <div class="strip" id="gstrip" tabindex="0" aria-label="All pictures"></div>
-  </div>
-</section>
-
-<div class="gingham" aria-hidden="true"></div>
-
-<section class="band field" id="roadmap">
-  <div class="wrap">
-    <h2 class="head">Roadmap</h2>
-    <ol class="plots" id="plots"></ol>
-  </div>
-</section>
-
-<div class="gingham" aria-hidden="true"></div>
-
-<section class="band slop hayloft" id="hayloft">
-  <div class="wrap">
-    <div class="slop-top">
-      <div>
-        <h2 class="slop-logo">Hayloft</h2>
-        <p class="slop-tag">A cosy co-op farm and restaurant game.</p>
-        <p class="slop-lead">Grow your own crops, cook them into meals and serve them in a little diner in town.
-          Play with friends, get to know the neighbours, and watch the seasons and the weather roll by.</p>
-        <a class="play" href="#launcher">Testers: get it in the launcher</a>
-        <p class="slop-fine">"Hayloft" is a working name. Testers with a code play it now in the launcher as Homegrown Diner Remake.</p>
-      </div>
-      <img class="slop-hero" src="images/hayloft/diner.jpg" width="1600" height="900" loading="lazy"
-        alt="A player in a big blue hat and their dog outside the diner, with its red and white awning">
-    </div>
-    <ul class="slop-shots">
-      <li><img src="images/hayloft/crops.jpg" width="640" height="400" loading="lazy" alt="Rows of corn, carrots and tomatoes in a farm field"><span>Grow your crops</span></li>
-      <li><img src="images/hayloft/diner-inside.jpg" width="1280" height="720" loading="lazy" alt="Inside the diner: booths full of Diners and stools along the counter"><span>Serve the town</span></li>
-      <li><img src="images/hayloft/town-bus.jpg" width="1600" height="900" loading="lazy" alt="The player and their dog at a town bus stop next to a yellow bus full of townsfolk"><span>Meet the neighbours</span></li>
+    <h2>Meet the folks</h2>
+    <ul>
+      <li><img src="images/home/farmer.jpg" width="720" height="720" loading="lazy" alt="The farmer, in a plaid shirt and overalls"><h3>You</h3><p>A new farmer with a big barn to fill.</p></li>
+      <li><img src="images/home/june.jpg" width="720" height="720" loading="lazy" alt="June, with a grey braid and a straw hat"><h3>June</h3><p>The farmer next door. She gets you started.</p></li>
+      <li><img src="images/home/bea.jpg" width="720" height="720" loading="lazy" alt="Bea, in a yellow shirt and an apron"><h3>Bea</h3><p>She knows how to run a restaurant, and she'll teach you.</p></li>
+      <li><img src="images/home/maya.jpg" width="720" height="720" loading="lazy" alt="Maya, with red braids and a tall white hat"><h3>Maya</h3><p>Your cousin who loves growing things. Play as her or any of the seven cousins.</p></li>
     </ul>
   </div>
 </section>
 
-<section class="band slop" id="hayhem">
-  <a id="slop-to-farm"></a><!-- links from before the game was called Hayhem still land here -->
-  <div class="wrap">
-    <div class="slop-top">
-      <div>
-        <h2 class="slop-logo">Hayhem</h2>
-        <p class="slop-tag">Farm hard. Cause chaos. Take over the city.</p>
-        <p class="slop-lead">You arrive broke in Hayhem City, where everyone eats gloop. Grow real food on the Open Farms, sell it,
-          keep your cash away from Bandits, pop crows and smash the Gem Pi&ntilde;ata for gems.</p>
-        <a class="play" href="https://hayhem.haybalegames.com/" target="_blank" rel="noopener">Play in your browser</a>
-        <p class="slop-fine">Free. Plays on phones and PCs, alone or with friends, and it's in the launcher too.</p>
-      </div>
-      <img class="slop-hero" src="images/slop-to-farm/town-square.jpg" width="1600" height="900" loading="lazy"
-        alt="Hayhem: Sal and Bella in Hayhem City's square with a puppy and a baby dragon, the grinning fountain and the Big Market behind them">
-    </div>
-    <ul class="slop-shots">
-      <li><img src="images/slop-to-farm/open-farms.jpg" width="1600" height="900" loading="lazy" alt="Friends cheering at the Open Farms, in front of rows of crops"><span>Grow on the Open Farms</span></li>
-      <li><img src="images/slop-to-farm/gravy-gulch-run.jpg" width="1600" height="900" loading="lazy" alt="A buggy and a scooter racing out of town with a red plane overhead"><span>Race your friends out of town</span></li>
-      <li><img src="images/slop-to-farm/mega-mixer.jpg" width="1600" height="900" loading="lazy" alt="Sal and Bella outside the Gloop Cannery, with the Mega Mixer behind them"><span>Blow up the Mega Mixer</span></li>
-    </ul>
-  </div>
+<section class="together">
+  <img src="images/home/farm-wide.jpg" width="2200" height="1238" loading="lazy" alt="Crop rows leading to the barn Restaurant, with the farmer, a horse, a dog and Bea waving">
+  <div class="band"><h2>Bring your friends</h2><p>Play on your own, or share one farm online with up to eight players.</p></div>
 </section>
 
-<section class="band nextgame" id="next-game">
-  <div class="wrap next-in">
-    <div class="next-card" aria-hidden="true">?</div>
+<section class="road band" id="roadmap">
+  <div class="wrap"><h2>Roadmap</h2><ol id="plots"></ol></div>
+</section>
+
+<section class="launcher band" id="launcher">
+  <div class="wrap">
     <div>
-      <h2 class="head">Next Game</h2>
-      <p class="next-tag">Something goofy is cooking.</p>
-      <p>It'll show up in the launcher by itself when it's ready.</p>
+      <h2>Get the launcher</h2>
+      <p class="lead">One small app for all our games. It downloads them, keeps them up to date and starts them.</p>
+      <div class="win">
+        <a class="btn" href="downloads/HaybaleGamesSetup.exe" download>Download for Windows</a>
+        <p>Windows 10 or 11, free, about 240 KB. It installs for your account only and comes with an uninstaller.</p>
+        <p>Windows may say it protected your PC, because the launcher is new. Choose <b>More info</b>, then <b>Run anyway</b>.</p>
+      </div>
+      <p class="notwin" hidden>The launcher is for Windows PCs. Open this page on one to download it.</p>
     </div>
+    <ol class="steps">
+      <li>Install the launcher.</li>
+      <li>Pick Haybale Adventures on the left.</li>
+      <li>Type your tester code, then press Install and Play.</li>
+    </ol>
   </div>
 </section>
 
-<div class="gingham" aria-hidden="true"></div>
-
-<section class="band barn" id="launcher">
-  <div class="wrap launch">
-    <div class="launch-copy">
-      <h2 class="head">Haybale Games launcher</h2>
-      <p class="lead">One small app for all our games. It downloads them, keeps them up to date and starts them with one big Play button.</p>
-      <a class="dl" href="downloads/HaybaleGamesSetup.exe" download>Download for Windows</a>
-      <p class="notwin" hidden>The launcher is for Windows PCs.<br>
-        <a class="dl" href="https://hayhem.haybalegames.com/" target="_blank" rel="noopener">Play Hayhem in your browser</a></p>
-      <p class="fine">Windows 10 or 11. Free, about 240 KB. Open the setup to install it for your account (no admin needed),
-        with a Start menu shortcut and an uninstaller. Windows may say it protected your PC because the launcher is new: choose <b>More info</b>, then <b>Run anyway</b>.</p>
-      <ul class="games">
-        <li><b>Haybale Adventures</b><span>Testers with an access code play it now. Everyone else, soon.</span></li>
-        <li><b>Hayhem</b><span>Free. Install it and play in its own window, or play in your web browser instead.</span></li>
-        <li><b>And more</b><span>New games show up in the launcher by themselves.</span></li>
-      </ul>
+<section class="more band" id="next-game">
+  <div class="wrap">
+    <h2>More from Haybale Games</h2>
+    <div class="pair">
+      <a id="hayhem" href="https://hayhem.haybalegames.com/"><img src="images/slop-to-farm/town-square.jpg" width="1600" height="900" loading="lazy" alt=""><b>Hayhem</b><span>Farm hard. Cause chaos. Free in your browser.</span></a>
+      <a id="hayloft" href="https://haybalegames.com/#homegrown-diner-test"><img src="images/hayloft/diner.jpg" width="1600" height="900" loading="lazy" alt=""><b>Hayloft</b><span>A cosy farm and diner game, for testers now.</span></a>
     </div>
-    <img class="launch-shot" src="images/launcher.png" width="1100" height="660" loading="lazy"
-      alt="The Haybale Games launcher: Homegrown Diner, Homegrown Diner Remake, Hayhem and Next Game on the left, Homegrown Diner's diner art, What's new, and a big Play button">
   </div>
 </section>
+</main>
 
-<footer class="foot">
-  <div class="wrap foot-in">
-    <span class="mark">Haybale Adventures</span>
-    <span>Pictures updated <span id="upd"></span>. Work in progress, so things will change.</span>
-    <a href="report.html">Report a problem</a>
-    <a href="privacy.html">Privacy</a>
-    <a href="#home">Back to top</a>
-  </div>
-</footer>
+<footer class="band"><div class="wrap">
+  <b>Haybale Adventures</b>
+  <span>Pictures are from the game. It's still being made, so things will change.</span>
+  <a href="report.html">Report a problem</a>
+  <a href="privacy.html">Privacy</a>
+  <a href="https://haybalegames.com/">Haybale Games</a>
+</div></footer>
 
 <script src="media.js"></script>
-<script src="site.js"></script>
+<script src="home.js"></script>
 </body>
 </html>

@@ -6,20 +6,18 @@ A plain static site (no build step). Open `index.html` in a browser to see it.
 
 Everything you change lives in **media.js**:
 
-- **New picture:** put the file in `images/` (JPG, about 1600 px wide is plenty) and add a line to `pictures`, e.g.
-  `{ file: "new-kitchen.jpg", caption: "The new kitchen" },`
-  The first line shows first.
-- **Trailer:** upload it to YouTube (Unlisted is fine), copy the code after `v=` in its link and paste it into `youtube: ""`. Add more lines to `trailers` for more than one; tabs appear by themselves.
+- **Trailer:** upload it to YouTube (Unlisted is fine), copy the code after `v=` in its link and paste it into `youtube: ""`.
 - **Roadmap:** change `state` to `done`, `now`, `next` or `later`. Keep the words short and vague.
-- **Date:** change `updated`.
 
 Then commit and push; GitHub Pages republishes in a minute or two.
 
 ## Files
 
 - `index.html` page layout
-- `style.css` colours, fonts, layout
-- `site.js` builds the trailer, gallery and roadmap from media.js
+- `home.css`, `home.js` the front page: its look, and the trailer and roadmap built from media.js
+- `style.css` the look of the privacy and report pages
+- `images/home/` the front page's pictures, all taken in the game (layouts and tool: `Docs/Art/KeyArt` in farm_to_table).
+  The title is text on top, never part of a picture. `tools/share-card.js` makes the link preview
 - `media.js` the list you edit
 - `report.html`, `report.js` the "Report a problem" form; it posts to the report box (`Tools/bug_reports` in the
   FarmRestaurant repo). The launcher opens it as `report.html?game=<id>&v=<version>`
