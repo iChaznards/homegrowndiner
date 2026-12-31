@@ -130,6 +130,46 @@
       "build": "2026-12-31_053030"
     },
     {
+      "game": "homegrown-diner-test",
+      "title": "Steadier camera at shop doors, and real birdsong",
+      "body": "Camera: near Gus's, the clinic, the school, Town Hall and Sam's, it stays out of walls and roofs when you back up to the door, so you can keep seeing your Farmer. It no longer jumps or shakes there either.\n\nSounds: a rooster crows each morning once your farm has a chicken coop. The birds are now real recordings with quiet gaps between the calls. You hear them most in the early morning and early evening.\n\nIf you play together, it's best if everyone updates.",
+      "date": "2026-12-30",
+      "tag": "Update",
+      "build": "2026-12-30_192551"
+    },
+    {
+      "game": "homegrown-diner-test",
+      "title": "A free camera",
+      "body": "In town the view now sits lower, down in the streets. Hold the right mouse button and drag to look all around, up at the clock tower or almost straight down. Once you tilt it, it stays the way you left it. The camera keeps out of walls and awnings.\n\nFixed: feet stay on top of soil, porches and stairs. Rain and snow no longer fall through roofs. Looking up inside a shop shows its ceiling instead of the sky.\n\nFaster: shop doors and the minimap take a little less work from your computer.\n\nIf you play together, it's best if everyone updates.",
+      "date": "2026-12-30",
+      "tag": "Update",
+      "build": "2026-12-30_021749"
+    },
+    {
+      "game": "homegrown-diner-test",
+      "title": "Easier quests, and messages you have time to read",
+      "body": "Everyone playing together needs this version.\n\nWith Easy words and pictures on (in Settings), quests ask for smaller numbers too. Messages and speech bubbles stay up long enough to read, a click closes them early, and important ones wait until you close them.\n\nAll eight cousins sit together at the Harvest Party. Friday Rush can be done on any open day, Price War counts one good day at a time, and Lou only orders dishes you can make in that season.\n\nFixed: accepting a friend's invite in Steam's window could leave the game standing still. When playing together, your birthday date is no longer sent to friends.\n\nChanged: the report form and the computer survey are out of the game.",
+      "date": "2026-12-29",
+      "tag": "Update",
+      "build": "2026-12-29_063239"
+    },
+    {
+      "game": "homegrown-diner-test",
+      "title": "Weekly challenges, an easy mode and Hank's Butcher Shop",
+      "body": "Everyone playing together needs this version.\n\nNew: a weekly challenge with results on Saturday, and a food writer who asks for dishes you have never cooked. An easy mode with short words, big text and four voices that read them aloud.\n\nTown: Hank's Butcher Shop is a real building to walk into, food stands line an alley on the town square, and a Sunday cooking show on the diner radio teaches recipes.\n\nPets: keep every pet you like. One walks with you, brings gifts and fetches things nearby.\n\nFixed: quests that could get stuck (Flour, early Wheat and Lou's full room), falling through the farmhouse floor after loading, and getting wedged on the ride-on.\n\nSaves: farms saved in this version won't open in older ones. The game keeps a copy of your farm first: choose Older saves on the title screen and pick the row that says \"before an update\".",
+      "date": "2026-12-28",
+      "tag": "Update",
+      "build": "2026-12-28_091134"
+    },
+    {
+      "game": "homegrown-diner-test",
+      "title": "Pets, and a new chapter with Bea",
+      "body": "New: pets you can take home, a pet store and an animal shelter, a new chapter with Bea, a friendly butcher's stall beside Hank's with new meat dishes, softer light, 14 night seasons, and new prices for fish.\n\nFixed: Rue now comes home, so the story can be finished.\n\nTyped chat is off until a grown-up turns it on in Settings. Ready-made phrases and emotes always work.\n\nSaves: farms saved in this version won't open in older ones. The game keeps a copy of your farm first: choose Older saves on the title screen and pick the row that says \"before an update\".",
+      "date": "2026-12-26",
+      "tag": "Update",
+      "build": "2026-12-26_191201"
+    },
+    {
       "game": "launcher",
       "title": "One place for your code",
       "body": "Type your access code once, at the bottom left, and press Unlock. The games it opens show up in the list. If you already typed a code, the launcher keeps it.\n\nThere's also a new Report a problem button. It opens the form on our website.",
