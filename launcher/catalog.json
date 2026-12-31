@@ -73,7 +73,7 @@
     {
       "id": "homegrown-diner-test",
       "name": "Homegrown Diner",
-      "tagline": "Grow it, cook it, serve it, with friends.",
+      "tagline": "Grow it, cook it, serve it, with friends. Ages 13+",
       "accent": "#5cb944",
       "phone": null,
       "pc_only_note": "On PC for testers",
@@ -121,6 +121,14 @@
     }
   ],
   "patch_notes": [
+    {
+      "game": "homegrown-diner-test",
+      "title": "Easier settings and a faster Town",
+      "body": "Settings: everything stands in groups now. Point at a setting and a card tells you what it does and what each choice means. You can also pick a screen size from 480p up to 8K, as far as your screen can show it.\n\nIf the game feels slow, look for Upscaling in Settings. It draws a smaller picture and makes it bigger, which can help some computers. It stays off until you pick it.\n\nTown: it takes less work from your computer.\n\nIf you play together, it's best if everyone updates.",
+      "date": "2026-12-31",
+      "tag": "Update",
+      "build": "2026-12-31_053030"
+    },
     {
       "game": "launcher",
       "title": "One place for your code",
