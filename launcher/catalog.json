@@ -14,7 +14,7 @@
       "pc": {
         "type": "web",
         "url": "https://hayhem.haybalegames.com/",
-        "app": { "server": "https://slop.haybalegames.com/get/pc/", "folder": "HaybaleGames\\slop-to-farm" }
+        "app": { "server": "https://hayhem.haybalegames.com/get/pc/", "folder": "HaybaleGames\\slop-to-farm" }
       },
       "art": {
         "images": [
