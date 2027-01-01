@@ -35,37 +35,18 @@
       }
     },
     {
-      "id": "homegrown-diner",
+      "id": "haybale-adventures",
       "name": "Haybale Adventures",
-      "tagline": "Grow it, cook it, serve it.",
+      "tagline": "Tall tales. Real trouble. Bring a bucket.",
       "accent": "#ffb627",
-      "phone": null,
-      "pc_only_note": "On PC for now",
-      "pc": {
-        "type": "patch",
-        "server": "https://apps.homegrowndiner.com/pc/",
-        "code": true,
-        "folder": "HomegrownDiner\\Game"
-      },
+      "coming_soon": true,
       "art": {
         "images": [
-          "https://homegrowndiner.com/images/hero.jpg",
-          "https://homegrowndiner.com/images/golden-hour.jpg",
-          "https://homegrowndiner.com/images/barn-and-friends.jpg",
-          "https://homegrowndiner.com/images/farmhouse-path.jpg",
-          "https://homegrowndiner.com/images/evening-drive.jpg",
-          "https://homegrowndiner.com/images/full-house.jpg",
-          "https://homegrowndiner.com/images/front-porch.jpg"
-        ],
-        "floaters": [
-          "https://homegrowndiner.com/images/crops/carrot.png",
-          "https://homegrowndiner.com/images/crops/corn.png",
-          "https://homegrowndiner.com/images/crops/tomato.png",
-          "https://homegrowndiner.com/images/crops/pumpkin.png",
-          "https://homegrowndiner.com/images/crops/strawberry.png",
-          "https://homegrowndiner.com/images/crops/cabbage.png",
-          "https://homegrowndiner.com/images/crops/eggplant.png",
-          "https://homegrowndiner.com/images/crops/wheat.png"
+          "https://homegrowndiner.com/images/launcher/haybale-adventures/face-off.jpg",
+          "https://homegrowndiner.com/images/launcher/haybale-adventures/suited-up.jpg",
+          "https://homegrowndiner.com/images/launcher/haybale-adventures/straw-king.jpg",
+          "https://homegrowndiner.com/images/launcher/haybale-adventures/scarecrow-and-goblins.jpg",
+          "https://homegrowndiner.com/images/launcher/haybale-adventures/pumpkin-rollers.jpg"
         ],
         "particles": "pollen"
       }
@@ -241,6 +222,14 @@
   ],
   "news": [
     {
+      "id": "n8",
+      "title": "Haybale Adventures is a whole new game",
+      "body": "Our first farm and diner game has retired. Haybale Adventures is now a story adventure with milk-can armor, angry pumpkins and the Straw King. We're still making it. See the teaser at haybalegames.com.",
+      "date": "2027-01-01",
+      "game": "haybale-adventures",
+      "tag": "New game"
+    },
+    {
       "id": "n4",
       "title": "Homegrown Diner is in the launcher",
       "body": "Testers: the newest build of the co-op remake is ready. Pick it in the PC launcher and press Install or Update.",
@@ -262,14 +251,6 @@
       "body": "Add it to your Home Screen and your games open full screen.",
       "date": "2026-12-18",
       "tag": "Launcher"
-    },
-    {
-      "id": "n3",
-      "title": "Haybale Adventures: the menu is set",
-      "body": "The design questions are answered and the farm and diner loop is locked in.",
-      "date": "2026-12-12",
-      "game": "homegrown-diner",
-      "tag": "Dev diary"
     }
   ]
 }

@@ -4,24 +4,22 @@ A plain static site (no build step). Open `index.html` in a browser to see it.
 
 ## Updating it
 
-Everything you change lives in **media.js**:
-
-- **Trailer:** upload it to YouTube (Unlisted is fine), copy the code after `v=` in its link and paste it into `youtube: ""`.
-- **Roadmap:** change `state` to `done`, `now`, `next` or `later`. Keep the words short and vague.
+- **Teaser:** comes from haybalegames.com by itself (`trailer` of Haybale Adventures in its `games.js`).
+- **Words and pictures:** change `index.html`; pictures are in `images/home/`.
 
 Then commit and push; GitHub Pages republishes in a minute or two.
+The first farm and diner game, which used this name and page until 31 December 2026, has retired.
 
 ## Files
 
 - `index.html` page layout
-- `home.css`, `home.js` the front page: its look, and the trailer and roadmap built from media.js
+- `home.css`, `home.js` the front page: its look, and the newest teaser
 - `style.css` the look of the privacy and report pages
-- `images/home/` the front page's pictures, all taken in the game (layouts and tool: `Docs/Art/KeyArt` in farm_to_table).
-  The title is text on top, never part of a picture. `tools/share-card.js` makes the link preview
-- `media.js` the list you edit
+- `images/home/` the front page's pictures: stills filmed with the game's models, and the first creature pictures. The title is
+  text on top, never part of a picture. `tools/share-card.js` makes the link preview
 - `report.html`, `report.js` the "Report a problem" form; it posts to the report box (`Tools/bug_reports` in the
   FarmRestaurant repo). The launcher opens it as `report.html?game=<id>&v=<version>`
-- `images/` screenshots; `images/crops/` crop icons from the game; `images/launcher.png` the launcher
+- `images/launcher/` the pictures behind each game in the launcher
 - `downloads/HaybaleGamesLauncher.exe` the Haybale Games launcher for Windows; `downloads/launcher.json` tells
   open launchers about it (version + sha256, update both together) (source and how to rebuild it:
   `pc/` in the hayride-launcher repo)
