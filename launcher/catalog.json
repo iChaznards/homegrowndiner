@@ -9,7 +9,8 @@
       "phone": {
         "url": "https://farm.homegrowndiner.com/",
         "open": "frame",
-        "orientation": "any"
+        "orientation": "any",
+        "picture": "art/slop-to-farm.jpg"
       },
       "pc": {
         "type": "web",
@@ -40,6 +41,7 @@
       "tagline": "Tall tales. Real trouble. Bring a bucket.",
       "accent": "#ffb627",
       "coming_soon": true,
+      "phone": { "picture": "art/haybale-adventures.jpg" },
       "art": {
         "images": [
           "https://homegrowndiner.com/images/launcher/haybale-adventures/face-off.jpg",
@@ -238,16 +240,32 @@
       "tag": "Test Build"
     },
     {
-      "id": "n2",
-      "title": "Towns and police arrive in Hayhem",
-      "body": "Build a house, plant crops, and try not to get arrested.",
-      "date": "2026-12-15",
+      "id": "n7",
+      "title": "Tap to play Hayhem",
+      "body": "On a phone, tap where you want to go, tap a car to drive it, or tap a bad guy to shoot. Fences jump themselves.",
+      "date": "2026-12-24",
+      "game": "slop-to-farm",
+      "tag": "Patch notes"
+    },
+    {
+      "id": "n6",
+      "title": "Wings, skateboards and a hoverboard",
+      "body": "Pick from 13 pairs of wings, plus skateboards, surfboards and bikes. You buy them with gems you earn by playing.",
+      "date": "2026-12-23",
+      "game": "slop-to-farm",
+      "tag": "Patch notes"
+    },
+    {
+      "id": "n5",
+      "title": "Fire in town!",
+      "body": "Buildings can catch fire now. Help the fire crew put them out, and step inside the seed shop, market, bank and hospital.",
+      "date": "2026-12-23",
       "game": "slop-to-farm",
       "tag": "Patch notes"
     },
     {
       "id": "n0",
-      "title": "Hayride is on your phone",
+      "title": "Haybale Games is on your phone",
       "body": "Add it to your Home Screen and your games open full screen.",
       "date": "2026-12-18",
       "tag": "Launcher"
